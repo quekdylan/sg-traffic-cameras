@@ -1,6 +1,6 @@
 # Bus lane paint left out
 
-222 places, 5.1 km of paint in all. These lines couldn't be tied to one carriageway and direction, so devices don't warn for them. Most are contraflow bus lanes, lanes inside bus interchanges and paint on roads OpenStreetMap doesn't have. Nothing here needs fixing.
+225 places, 5.1 km of paint in all. These lines couldn't be tied to one carriageway and direction, so devices don't warn for them. Most are contraflow bus lanes, lanes inside bus interchanges and paint on roads OpenStreetMap doesn't have. Nothing here needs fixing.
 
 | Place | Paint | Why |
 |---|---|---|
@@ -8,7 +8,6 @@
 | [1.38659, 103.84200](https://www.openstreetmap.org/?mlat=1.38659&mlon=103.84200#map=19/1.38659/103.84200) | 298 m | no road in OpenStreetMap |
 | [1.38549, 103.84244](https://www.openstreetmap.org/?mlat=1.38549&mlon=103.84244#map=19/1.38549/103.84244) | 262 m | no road in OpenStreetMap |
 | [1.38251, 103.84362](https://www.openstreetmap.org/?mlat=1.38251&mlon=103.84362#map=19/1.38251/103.84362) | 174 m | no road in OpenStreetMap |
-| [1.36917, 103.85889](https://www.openstreetmap.org/?mlat=1.36917&mlon=103.85889#map=19/1.36917/103.85889) | 160 m | no road in OpenStreetMap |
 | [1.30787, 103.84699](https://www.openstreetmap.org/?mlat=1.30787&mlon=103.84699#map=19/1.30787/103.84699) | 153 m | no road in OpenStreetMap |
 | [1.32870, 103.77733](https://www.openstreetmap.org/?mlat=1.32870&mlon=103.77733#map=19/1.32870/103.77733) | 141 m | no road in OpenStreetMap |
 | [1.38342, 103.84345](https://www.openstreetmap.org/?mlat=1.38342&mlon=103.84345#map=19/1.38342/103.84345) | 140 m | no road in OpenStreetMap |
@@ -19,6 +18,7 @@
 | [1.39212, 103.83742](https://www.openstreetmap.org/?mlat=1.39212&mlon=103.83742#map=19/1.39212/103.83742) | 102 m | no road in OpenStreetMap |
 | [1.32952, 103.77774](https://www.openstreetmap.org/?mlat=1.32952&mlon=103.77774#map=19/1.32952/103.77774) | 101 m | no road in OpenStreetMap |
 | [1.32795, 103.77677](https://www.openstreetmap.org/?mlat=1.32795&mlon=103.77677#map=19/1.32795/103.77677) | 99 m | no road in OpenStreetMap |
+| [1.36899, 103.85864](https://www.openstreetmap.org/?mlat=1.36899&mlon=103.85864#map=19/1.36899/103.85864) | 92 m | no road in OpenStreetMap |
 | [1.33785, 103.83883](https://www.openstreetmap.org/?mlat=1.33785&mlon=103.83883#map=19/1.33785/103.83883) | 79 m | no road in OpenStreetMap |
 | [1.30315, 103.85365](https://www.openstreetmap.org/?mlat=1.30315&mlon=103.85365#map=19/1.30315/103.85365) | 78 m | no road in OpenStreetMap |
 | [1.32829, 103.94882](https://www.openstreetmap.org/?mlat=1.32829&mlon=103.94882#map=19/1.32829/103.94882) | 77 m | no road in OpenStreetMap |
@@ -37,6 +37,7 @@
 | [1.30983, 103.71002](https://www.openstreetmap.org/?mlat=1.30983&mlon=103.71002#map=19/1.30983/103.71002) | 37 m | no road in OpenStreetMap |
 | [1.42079, 103.70287](https://www.openstreetmap.org/?mlat=1.42079&mlon=103.70287#map=19/1.42079/103.70287) | 35 m | too close to the road's centre line to tell the side |
 | [1.29086, 103.81172](https://www.openstreetmap.org/?mlat=1.29086&mlon=103.81172#map=19/1.29086/103.81172) | 34 m | no road in OpenStreetMap |
+| [1.33040, 103.70829](https://www.openstreetmap.org/?mlat=1.33040&mlon=103.70829#map=19/1.33040/103.70829) | 34 m | no road in OpenStreetMap |
 | [1.33432, 103.64775](https://www.openstreetmap.org/?mlat=1.33432&mlon=103.64775#map=19/1.33432/103.64775) | 32 m | too close to the road's centre line to tell the side |
 | [1.28708, 103.78516](https://www.openstreetmap.org/?mlat=1.28708&mlon=103.78516#map=19/1.28708/103.78516) | 32 m | too close to the road's centre line to tell the side |
 | [1.29515, 103.77061](https://www.openstreetmap.org/?mlat=1.29515&mlon=103.77061#map=19/1.29515/103.77061) | 28 m | too close to the road's centre line to tell the side |
@@ -47,6 +48,7 @@
 | [1.33183, 103.83858](https://www.openstreetmap.org/?mlat=1.33183&mlon=103.83858#map=19/1.33183/103.83858) | 25 m | no road in OpenStreetMap |
 | [1.32107, 103.85718](https://www.openstreetmap.org/?mlat=1.32107&mlon=103.85718#map=19/1.32107/103.85718) | 25 m | no road in OpenStreetMap |
 | [1.31744, 103.65128](https://www.openstreetmap.org/?mlat=1.31744&mlon=103.65128#map=19/1.31744/103.65128) | 24 m | too close to the road's centre line to tell the side |
+| [1.33499, 103.70921](https://www.openstreetmap.org/?mlat=1.33499&mlon=103.70921#map=19/1.33499/103.70921) | 23 m | no road in OpenStreetMap |
 | [1.41929, 103.70217](https://www.openstreetmap.org/?mlat=1.41929&mlon=103.70217#map=19/1.41929/103.70217) | 23 m | too close to the road's centre line to tell the side |
 | [1.30877, 103.84641](https://www.openstreetmap.org/?mlat=1.30877&mlon=103.84641#map=19/1.30877/103.84641) | 21 m | no road in OpenStreetMap |
 | [1.31497, 103.65380](https://www.openstreetmap.org/?mlat=1.31497&mlon=103.65380#map=19/1.31497/103.65380) | 20 m | too close to the road's centre line to tell the side |
@@ -98,6 +100,7 @@
 | [1.27979, 103.86492](https://www.openstreetmap.org/?mlat=1.27979&mlon=103.86492#map=19/1.27979/103.86492) | 10 m | no road in OpenStreetMap |
 | [1.34873, 103.87480](https://www.openstreetmap.org/?mlat=1.34873&mlon=103.87480#map=19/1.34873/103.87480) | 10 m | no road in OpenStreetMap |
 | [1.29079, 103.78714](https://www.openstreetmap.org/?mlat=1.29079&mlon=103.78714#map=19/1.29079/103.78714) | 10 m | no road in OpenStreetMap |
+| [1.36929, 103.85952](https://www.openstreetmap.org/?mlat=1.36929&mlon=103.85952#map=19/1.36929/103.85952) | 10 m | no road in OpenStreetMap |
 | [1.33280, 103.86831](https://www.openstreetmap.org/?mlat=1.33280&mlon=103.86831#map=19/1.33280/103.86831) | 10 m | no road in OpenStreetMap |
 | [1.40898, 103.90608](https://www.openstreetmap.org/?mlat=1.40898&mlon=103.90608#map=19/1.40898/103.90608) | 10 m | no road in OpenStreetMap |
 | [1.36851, 103.69395](https://www.openstreetmap.org/?mlat=1.36851&mlon=103.69395#map=19/1.36851/103.69395) | 9 m | no road in OpenStreetMap |
@@ -126,7 +129,6 @@
 | [1.33329, 103.70347](https://www.openstreetmap.org/?mlat=1.33329&mlon=103.70347#map=19/1.33329/103.70347) | 7 m | no road in OpenStreetMap |
 | [1.27777, 103.81996](https://www.openstreetmap.org/?mlat=1.27777&mlon=103.81996#map=19/1.27777/103.81996) | 7 m | no road in OpenStreetMap |
 | [1.36872, 103.83644](https://www.openstreetmap.org/?mlat=1.36872&mlon=103.83644#map=19/1.36872/103.83644) | 7 m | no road in OpenStreetMap |
-| [1.34033, 103.77023](https://www.openstreetmap.org/?mlat=1.34033&mlon=103.77023#map=19/1.34033/103.77023) | 7 m | no road in OpenStreetMap |
 | [1.41374, 103.75184](https://www.openstreetmap.org/?mlat=1.41374&mlon=103.75184#map=19/1.41374/103.75184) | 7 m | no road in OpenStreetMap |
 | [1.36377, 103.74920](https://www.openstreetmap.org/?mlat=1.36377&mlon=103.74920#map=19/1.36377/103.74920) | 6 m | no road in OpenStreetMap |
 | [1.27753, 103.83847](https://www.openstreetmap.org/?mlat=1.27753&mlon=103.83847#map=19/1.27753/103.83847) | 6 m | no road in OpenStreetMap |
@@ -214,6 +216,7 @@
 | [1.28569, 103.82713](https://www.openstreetmap.org/?mlat=1.28569&mlon=103.82713#map=19/1.28569/103.82713) | 4 m | no road in OpenStreetMap |
 | [1.40809, 103.90567](https://www.openstreetmap.org/?mlat=1.40809&mlon=103.90567#map=19/1.40809/103.90567) | 3 m | no road in OpenStreetMap |
 | [1.29925, 103.82663](https://www.openstreetmap.org/?mlat=1.29925&mlon=103.82663#map=19/1.29925/103.82663) | 3 m | no road in OpenStreetMap |
+| [1.34031, 103.77012](https://www.openstreetmap.org/?mlat=1.34031&mlon=103.77012#map=19/1.34031/103.77012) | 3 m | no road in OpenStreetMap |
 | [1.39858, 103.87290](https://www.openstreetmap.org/?mlat=1.39858&mlon=103.87290#map=19/1.39858/103.87290) | 3 m | no road in OpenStreetMap |
 | [1.31038, 103.90803](https://www.openstreetmap.org/?mlat=1.31038&mlon=103.90803#map=19/1.31038/103.90803) | 3 m | no road in OpenStreetMap |
 | [1.39975, 103.87241](https://www.openstreetmap.org/?mlat=1.39975&mlon=103.87241#map=19/1.39975/103.87241) | 3 m | no road in OpenStreetMap |
