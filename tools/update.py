@@ -75,7 +75,6 @@ def label(c):
     return f"#{c['id']} {c['category']}: {c['location']} ({c['lat']}, {c['lon']})"
 
 
-MAX_END_M = 150      # a path must end this close to its camera
 MIN_LEN_M, MAX_LEN_M = 20, 1500
 
 
@@ -90,9 +89,6 @@ def path_problem(cam, pts):
         lat0, lat1, lon0, lon1 = build.bounds_for(cam)
         if not (lat0 < p[0] < lat1 and lon0 < p[1] < lon1):
             return "goes outside " + ("Malaysia" if build.is_my(cam) else "Singapore")
-    end = build.metres(pts[-1], (cam["lat"], cam["lon"]))
-    if end > MAX_END_M:
-        return f"ends {end:.0f} m from the camera (it must end within {MAX_END_M} m)"
     length = sum(build.metres(a, b) for a, b in zip(pts, pts[1:]))
     if not MIN_LEN_M <= length <= MAX_LEN_M:
         return f"is {length:.0f} m long (it must be {MIN_LEN_M} to {MAX_LEN_M} m)"
