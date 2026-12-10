@@ -1,6 +1,6 @@
 Published 0 new camera(s) and updated 1 path(s).
 
 Path updated:
-- #145 Red light: Sembawang Way by Sembawang Dr twds Woodlands Ave 10 (1.44901, 103.81823)
+- #212 Red light: West Coast H'way by Wholesale Centre twds Pasir Panjang Rd (1.288351, 103.776435)
 
 0 camera(s) still waiting for review.
