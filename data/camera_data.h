@@ -39,9 +39,9 @@ struct Camera {
     uint16_t firstPoint;  // index of its first point in kCameraPoints
 };
 
-static constexpr uint32_t kCameraDataVersion = 20261209;  // manifest.json version
+static constexpr uint32_t kCameraDataVersion = 20261211;  // manifest.json version
 static constexpr uint16_t kCameraCount = 382;
-static constexpr uint16_t kCameraPointCount = 1380;
+static constexpr uint16_t kCameraPointCount = 1379;
 
 static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1327611, 103814017}, {1327319, 103814043}, {1326571, 103814007}, {1325166, 103813870}, {1324029, 103813635},  // #1
@@ -254,7 +254,7 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1351762, 103835705}, {1350659, 103836092}, {1349599, 103836954}, {1348729, 103837584},  // #208
     {1292899, 103849688}, {1294520, 103850537}, {1295842, 103851727},  // #209
     {1297889, 103853463}, {1300655, 103855778},  // #210
-    {1285248, 103779609}, {1286014, 103779015}, {1286649, 103778441}, {1287089, 103777937}, {1287700, 103777012},  // #211
+    {1289260, 103773785}, {1288741, 103775175}, {1287813, 103777074},  // #211
     {1289525, 103773023}, {1288741, 103775175}, {1288182, 103776356},  // #212
     {1309105, 103760515}, {1306729, 103763224},  // #213
     {1303042, 103765195}, {1305195, 103764201}, {1305910, 103763832}, {1306260, 103763571},  // #214
@@ -285,14 +285,14 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1440277, 103843637}, {1439748, 103844249}, {1438938, 103844897}, {1437983, 103845433}, {1437355, 103845654},  // #239
     {1447595, 103835451}, {1446617, 103836039}, {1445681, 103836782},  // #240
     {1432036, 103849684}, {1429535, 103852281},  // #241
-    {1295952, 103784446}, {1296605, 103783862}, {1297269, 103783111}, {1297482, 103782811}, {1298162, 103781638},  // #242
-    {1300121, 103778663}, {1298945, 103780588}, {1298296, 103781766},  // #243
+    {1300121, 103778663}, {1298945, 103780588}, {1298296, 103781766},  // #242
+    {1295952, 103784446}, {1296605, 103783862}, {1297269, 103783111}, {1297482, 103782811}, {1298162, 103781638},  // #243
     {1345005, 103721949}, {1345081, 103722528}, {1345094, 103724043}, {1345005, 103724629}, {1344795, 103725506},  // #244
     {1344260, 103729047}, {1344296, 103727125}, {1344352, 103726724}, {1344670, 103725498},  // #245
     {1358283, 103738229}, {1359222, 103739134}, {1360948, 103740657},  // #246
     {1362455, 103742019}, {1360867, 103740769},  // #247
-    {1378780, 103776185}, {1380093, 103775848}, {1382313, 103775418},  // #248
-    {1385820, 103775115}, {1383905, 103775329}, {1382233, 103775572},  // #249
+    {1385820, 103775115}, {1383905, 103775329}, {1382233, 103775572},  // #248
+    {1378780, 103776185}, {1380093, 103775848}, {1382313, 103775418},  // #249
     {1309165, 103808648}, {1307306, 103811731},  // #250
     {1306530, 103814973}, {1306332, 103813662}, {1306341, 103813218}, {1306478, 103812771}, {1306834, 103812299}, {1307212, 103811633},  // #251
     {1339458, 103806333}, {1337043, 103809009},  // #252
@@ -312,11 +312,11 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1333357, 103889862}, {1331621, 103886710},  // #266
     {1352128, 103899778}, {1349496, 103898772}, {1348730, 103898551},  // #267
     {1277167, 103869395}, {1279281, 103872311},  // #268
-    {1281235, 103875381}, {1279110, 103872473},  // #269
+    {1277183, 103869417}, {1279298, 103872333},  // #269
     {1276525, 103868909}, {1274510, 103865924},  // #270
-    {1272556, 103862897}, {1273803, 103864693}, {1274652, 103865826},  // #271
+    {1276521, 103868904}, {1274507, 103865920},  // #271
     {1285037, 103878480}, {1284632, 103878428}, {1284062, 103878255}, {1283095, 103877706}, {1282685, 103877315}, {1282120, 103876580},  // #272
-    {1280183, 103873519}, {1282327, 103876414},  // #273
+    {1285026, 103878479}, {1284632, 103878428}, {1284062, 103878255}, {1283095, 103877706}, {1282685, 103877315}, {1282114, 103876571},  // #273
     {1297477, 103877067}, {1294102, 103875777},  // #274
     {1419229, 103771259}, {1422844, 103771166},  // #275
     {1331130, 103764269}, {1330291, 103764158}, {1329306, 103764104}, {1327524, 103764159},  // #276
@@ -325,12 +325,12 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1349244, 103963814}, {1345777, 103962790},  // #279
     {1316145, 104014780}, {1316934, 104015050}, {1319487, 104016147},  // #280
     {1316154, 104014782}, {1316934, 104015050}, {1319496, 104016151},  // #281
-    {1338875, 104024461}, {1335553, 104023040},  // #282
+    {1332269, 104021529}, {1335597, 104022937},  // #282
     {1332260, 104021526}, {1335589, 104022933},  // #283
     {1352533, 104030209}, {1349207, 104028796},  // #284
     {1352508, 104030198}, {1349182, 104028785},  // #285
-    {1316223, 104014803}, {1316934, 104015050}, {1319562, 104016179},  // #286
-    {1316083, 104014761}, {1316934, 104015050}, {1319428, 104016122},  // #287
+    {1322850, 104017683}, {1319524, 104016269},  // #286
+    {1322716, 104017625}, {1319389, 104016212},  // #287
     {1338120, 104024138}, {1334798, 104022716},  // #288
     {1338119, 104024138}, {1334797, 104022716},  // #289
     {1352550, 104030216}, {1349224, 104028803},  // #290
@@ -343,8 +343,8 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1359623, 103781437}, {1358191, 103782331}, {1357250, 103783073}, {1356729, 103783573},  // #297
     {1354363, 103786253}, {1355036, 103785264}, {1355684, 103784422}, {1356618, 103783456},  // #298
     {1318138, 103832647}, {1319244, 103829225},  // #299
-    {1358445, 103857421}, {1361840, 103858663},  // #300
-    {1365189, 103860030}, {1361789, 103858801},  // #301
+    {1365189, 103860030}, {1361789, 103858801},  // #300
+    {1358445, 103857421}, {1361840, 103858663},  // #301
     {1324377, 103764284}, {1323140, 103764297}, {1322434, 103764263}, {1321701, 103764124}, {1320816, 103763852},  // #302
     {1317571, 103762270}, {1318064, 103762585}, {1319276, 103763198}, {1320841, 103763778},  // #303
     {1309585, 103781455}, {1310443, 103780075}, {1310996, 103778949}, {1311368, 103778334},  // #304
@@ -358,8 +358,8 @@ static const CameraPoint kCameraPoints[kCameraPointCount] = {
     {1340870, 103834389}, {1341067, 103834842}, {1342623, 103837529},  // #312
     {1411697, 103785017}, {1411799, 103785312}, {1412531, 103788512},  // #313
     {1413390, 103792298}, {1412562, 103789975}, {1412395, 103788860},  // #314
-    {1298602, 103860275}, {1300753, 103863165},  // #315
-    {1302715, 103866189}, {1302143, 103865318}, {1300605, 103863271},  // #316
+    {1302715, 103866189}, {1302143, 103865318}, {1300605, 103863271},  // #315
+    {1298602, 103860275}, {1300753, 103863165},  // #316
     {1324701, 103898898}, {1325381, 103902428},  // #317
     {1326157, 103905932}, {1325529, 103903833}, {1325223, 103902461},  // #318
     {1329204, 103840933}, {1329514, 103841884}, {1329600, 103842352}, {1329715, 103843551}, {1329737, 103844465},  // #319
@@ -639,176 +639,176 @@ static const Camera kCameras[kCameraCount] = {
     {208, CameraType::RedLight, 4, 806},
     {209, CameraType::RedLight, 3, 810},
     {210, CameraType::RedLight, 2, 813},
-    {211, CameraType::RedLight, 5, 815},
-    {212, CameraType::RedLight, 3, 820},
-    {213, CameraType::RedLight, 2, 823},
-    {214, CameraType::RedLight, 4, 825},
-    {215, CameraType::RedLight, 7, 829},
-    {216, CameraType::RedLight, 2, 836},
-    {217, CameraType::RedLight, 3, 838},
-    {218, CameraType::RedLight, 2, 841},
-    {219, CameraType::RedLight, 4, 843},
-    {220, CameraType::RedLight, 7, 847},
-    {221, CameraType::RedLight, 3, 854},
-    {222, CameraType::RedLight, 5, 857},
-    {223, CameraType::RedLight, 6, 862},
-    {224, CameraType::RedLight, 2, 868},
-    {225, CameraType::RedLight, 3, 870},
-    {226, CameraType::RedLight, 2, 873},
-    {227, CameraType::RedLight, 3, 875},
-    {228, CameraType::RedLight, 4, 878},
-    {229, CameraType::RedLight, 2, 882},
-    {230, CameraType::RedLight, 5, 884},
-    {231, CameraType::RedLight, 3, 889},
-    {232, CameraType::RedLight, 3, 892},
-    {233, CameraType::RedLight, 5, 895},
-    {234, CameraType::RedLight, 5, 900},
-    {235, CameraType::RedLight, 2, 905},
-    {236, CameraType::RedLight, 4, 907},
-    {237, CameraType::RedLight, 2, 911},
-    {238, CameraType::RedLight, 3, 913},
-    {239, CameraType::RedLight, 5, 916},
-    {240, CameraType::RedLight, 3, 921},
-    {241, CameraType::RedLight, 2, 924},
-    {242, CameraType::FixedSpeed, 5, 926},
-    {243, CameraType::FixedSpeed, 3, 931},
-    {244, CameraType::FixedSpeed, 5, 934},
-    {245, CameraType::FixedSpeed, 4, 939},
-    {246, CameraType::FixedSpeed, 3, 943},
-    {247, CameraType::FixedSpeed, 2, 946},
-    {248, CameraType::FixedSpeed, 3, 948},
-    {249, CameraType::FixedSpeed, 3, 951},
-    {250, CameraType::FixedSpeed, 2, 954},
-    {251, CameraType::FixedSpeed, 6, 956},
-    {252, CameraType::FixedSpeed, 2, 962},
-    {253, CameraType::FixedSpeed, 3, 964},
-    {254, CameraType::FixedSpeed, 3, 967},
-    {255, CameraType::FixedSpeed, 2, 970},
-    {256, CameraType::FixedSpeed, 6, 972},
-    {257, CameraType::FixedSpeed, 3, 978},
-    {258, CameraType::FixedSpeed, 3, 981},
-    {259, CameraType::FixedSpeed, 2, 984},
-    {260, CameraType::FixedSpeed, 2, 986},
-    {261, CameraType::FixedSpeed, 6, 988},
-    {262, CameraType::FixedSpeed, 4, 994},
-    {263, CameraType::FixedSpeed, 2, 998},
-    {264, CameraType::FixedSpeed, 5, 1000},
-    {265, CameraType::FixedSpeed, 3, 1005},
-    {266, CameraType::FixedSpeed, 2, 1008},
-    {267, CameraType::FixedSpeed, 3, 1010},
-    {268, CameraType::FixedSpeed, 2, 1013},
-    {269, CameraType::FixedSpeed, 2, 1015},
-    {270, CameraType::FixedSpeed, 2, 1017},
-    {271, CameraType::FixedSpeed, 3, 1019},
-    {272, CameraType::FixedSpeed, 6, 1022},
-    {273, CameraType::FixedSpeed, 2, 1028},
-    {274, CameraType::FixedSpeed, 2, 1030},
-    {275, CameraType::MobileSpeed, 2, 1032},
-    {276, CameraType::MobileSpeed, 4, 1034},
-    {277, CameraType::MobileSpeed, 5, 1038},
-    {278, CameraType::MobileSpeed, 2, 1043},
-    {279, CameraType::MobileSpeed, 2, 1045},
-    {280, CameraType::AverageSpeed, 3, 1047},
-    {281, CameraType::AverageSpeed, 3, 1050},
-    {282, CameraType::AverageSpeed, 2, 1053},
-    {283, CameraType::AverageSpeed, 2, 1055},
-    {284, CameraType::AverageSpeed, 2, 1057},
-    {285, CameraType::AverageSpeed, 2, 1059},
-    {286, CameraType::AverageSpeed, 3, 1061},
-    {287, CameraType::AverageSpeed, 3, 1064},
-    {288, CameraType::AverageSpeed, 2, 1067},
-    {289, CameraType::AverageSpeed, 2, 1069},
-    {290, CameraType::AverageSpeed, 2, 1071},
-    {291, CameraType::AverageSpeed, 2, 1073},
-    {292, CameraType::LaserSpeed, 2, 1075},
-    {293, CameraType::LaserSpeed, 2, 1077},
-    {294, CameraType::LaserSpeed, 2, 1079},
-    {295, CameraType::LaserSpeed, 4, 1081},
-    {296, CameraType::LaserSpeed, 4, 1085},
-    {297, CameraType::LaserSpeed, 4, 1089},
-    {298, CameraType::LaserSpeed, 4, 1093},
-    {299, CameraType::LaserSpeed, 2, 1097},
-    {300, CameraType::LaserSpeed, 2, 1099},
-    {301, CameraType::LaserSpeed, 2, 1101},
-    {302, CameraType::LaserSpeed, 5, 1103},
-    {303, CameraType::LaserSpeed, 4, 1108},
-    {304, CameraType::LaserSpeed, 4, 1112},
-    {305, CameraType::LaserSpeed, 6, 1116},
-    {306, CameraType::LaserSpeed, 2, 1122},
-    {307, CameraType::LaserSpeed, 2, 1124},
-    {308, CameraType::LaserSpeed, 2, 1126},
-    {309, CameraType::LaserSpeed, 2, 1128},
-    {310, CameraType::LaserSpeed, 5, 1130},
-    {311, CameraType::LaserSpeed, 6, 1135},
-    {312, CameraType::LaserSpeed, 3, 1141},
-    {313, CameraType::LaserSpeed, 3, 1144},
-    {314, CameraType::LaserSpeed, 3, 1147},
-    {315, CameraType::LaserSpeed, 2, 1150},
-    {316, CameraType::LaserSpeed, 3, 1152},
-    {317, CameraType::LaserSpeed, 2, 1155},
-    {318, CameraType::LaserSpeed, 3, 1157},
-    {319, CameraType::LaserSpeed, 5, 1160},
-    {320, CameraType::LaserSpeed, 3, 1165},
-    {321, CameraType::LaserSpeed, 2, 1168},
-    {322, CameraType::LaserSpeed, 2, 1170},
-    {323, CameraType::LaserSpeed, 4, 1172},
-    {324, CameraType::LaserSpeed, 2, 1176},
-    {325, CameraType::LaserSpeed, 2, 1178},
-    {326, CameraType::LaserSpeed, 2, 1180},
-    {327, CameraType::LaserSpeed, 5, 1182},
-    {328, CameraType::LaserSpeed, 5, 1187},
-    {329, CameraType::LaserSpeed, 2, 1192},
-    {330, CameraType::LaserSpeed, 3, 1194},
-    {331, CameraType::LaserSpeed, 3, 1197},
-    {332, CameraType::LaserSpeed, 2, 1200},
-    {333, CameraType::LaserSpeed, 3, 1202},
-    {334, CameraType::LaserSpeed, 5, 1205},
-    {335, CameraType::LaserSpeed, 3, 1210},
-    {336, CameraType::LaserSpeed, 2, 1213},
-    {337, CameraType::LaserSpeed, 2, 1215},
-    {338, CameraType::LaserSpeed, 4, 1217},
-    {339, CameraType::LaserSpeed, 2, 1221},
-    {340, CameraType::LaserSpeed, 3, 1223},
-    {341, CameraType::LaserSpeed, 2, 1226},
-    {342, CameraType::Violation, 2, 1228},
-    {343, CameraType::Violation, 2, 1230},
-    {344, CameraType::Violation, 4, 1232},
-    {345, CameraType::Violation, 5, 1236},
-    {346, CameraType::Violation, 2, 1241},
-    {347, CameraType::Violation, 5, 1243},
-    {348, CameraType::Violation, 5, 1248},
-    {349, CameraType::Violation, 2, 1253},
-    {350, CameraType::Violation, 5, 1255},
-    {5001, CameraType::FixedSpeed, 2, 1260},
-    {5002, CameraType::FixedSpeed, 5, 1262},
-    {5003, CameraType::FixedSpeed, 2, 1267},
-    {5004, CameraType::FixedSpeed, 11, 1269},
-    {5005, CameraType::FixedSpeed, 7, 1280},
-    {5006, CameraType::FixedSpeed, 4, 1287},
-    {5007, CameraType::FixedSpeed, 2, 1291},
-    {5008, CameraType::FixedSpeed, 2, 1293},
-    {5009, CameraType::FixedSpeed, 2, 1295},
-    {5010, CameraType::RedLight, 3, 1297},
-    {5011, CameraType::RedLight, 3, 1300},
-    {5012, CameraType::FixedSpeed, 3, 1303},
-    {5013, CameraType::RedLight, 2, 1306},
-    {5014, CameraType::RedLight, 4, 1308},
-    {5015, CameraType::RedLight, 5, 1312},
-    {5016, CameraType::FixedSpeed, 5, 1317},
-    {5017, CameraType::FixedSpeed, 2, 1322},
-    {5018, CameraType::FixedSpeed, 2, 1324},
-    {5019, CameraType::FixedSpeed, 5, 1326},
-    {5020, CameraType::FixedSpeed, 3, 1331},
-    {5021, CameraType::FixedSpeed, 2, 1334},
-    {5022, CameraType::FixedSpeed, 2, 1336},
-    {5023, CameraType::FixedSpeed, 2, 1338},
-    {5024, CameraType::FixedSpeed, 5, 1340},
-    {5025, CameraType::RedLight, 6, 1345},
-    {5026, CameraType::RedLight, 3, 1351},
-    {5027, CameraType::FixedSpeed, 4, 1354},
-    {5028, CameraType::FixedSpeed, 5, 1358},
-    {5029, CameraType::FixedSpeed, 4, 1363},
-    {5030, CameraType::FixedSpeed, 3, 1367},
-    {5031, CameraType::RedLight, 3, 1370},
-    {5032, CameraType::FixedSpeed, 7, 1373},
+    {211, CameraType::RedLight, 3, 815},
+    {212, CameraType::RedLight, 3, 818},
+    {213, CameraType::RedLight, 2, 821},
+    {214, CameraType::RedLight, 4, 823},
+    {215, CameraType::RedLight, 7, 827},
+    {216, CameraType::RedLight, 2, 834},
+    {217, CameraType::RedLight, 3, 836},
+    {218, CameraType::RedLight, 2, 839},
+    {219, CameraType::RedLight, 4, 841},
+    {220, CameraType::RedLight, 7, 845},
+    {221, CameraType::RedLight, 3, 852},
+    {222, CameraType::RedLight, 5, 855},
+    {223, CameraType::RedLight, 6, 860},
+    {224, CameraType::RedLight, 2, 866},
+    {225, CameraType::RedLight, 3, 868},
+    {226, CameraType::RedLight, 2, 871},
+    {227, CameraType::RedLight, 3, 873},
+    {228, CameraType::RedLight, 4, 876},
+    {229, CameraType::RedLight, 2, 880},
+    {230, CameraType::RedLight, 5, 882},
+    {231, CameraType::RedLight, 3, 887},
+    {232, CameraType::RedLight, 3, 890},
+    {233, CameraType::RedLight, 5, 893},
+    {234, CameraType::RedLight, 5, 898},
+    {235, CameraType::RedLight, 2, 903},
+    {236, CameraType::RedLight, 4, 905},
+    {237, CameraType::RedLight, 2, 909},
+    {238, CameraType::RedLight, 3, 911},
+    {239, CameraType::RedLight, 5, 914},
+    {240, CameraType::RedLight, 3, 919},
+    {241, CameraType::RedLight, 2, 922},
+    {242, CameraType::FixedSpeed, 3, 924},
+    {243, CameraType::FixedSpeed, 5, 927},
+    {244, CameraType::FixedSpeed, 5, 932},
+    {245, CameraType::FixedSpeed, 4, 937},
+    {246, CameraType::FixedSpeed, 3, 941},
+    {247, CameraType::FixedSpeed, 2, 944},
+    {248, CameraType::FixedSpeed, 3, 946},
+    {249, CameraType::FixedSpeed, 3, 949},
+    {250, CameraType::FixedSpeed, 2, 952},
+    {251, CameraType::FixedSpeed, 6, 954},
+    {252, CameraType::FixedSpeed, 2, 960},
+    {253, CameraType::FixedSpeed, 3, 962},
+    {254, CameraType::FixedSpeed, 3, 965},
+    {255, CameraType::FixedSpeed, 2, 968},
+    {256, CameraType::FixedSpeed, 6, 970},
+    {257, CameraType::FixedSpeed, 3, 976},
+    {258, CameraType::FixedSpeed, 3, 979},
+    {259, CameraType::FixedSpeed, 2, 982},
+    {260, CameraType::FixedSpeed, 2, 984},
+    {261, CameraType::FixedSpeed, 6, 986},
+    {262, CameraType::FixedSpeed, 4, 992},
+    {263, CameraType::FixedSpeed, 2, 996},
+    {264, CameraType::FixedSpeed, 5, 998},
+    {265, CameraType::FixedSpeed, 3, 1003},
+    {266, CameraType::FixedSpeed, 2, 1006},
+    {267, CameraType::FixedSpeed, 3, 1008},
+    {268, CameraType::FixedSpeed, 2, 1011},
+    {269, CameraType::FixedSpeed, 2, 1013},
+    {270, CameraType::FixedSpeed, 2, 1015},
+    {271, CameraType::FixedSpeed, 2, 1017},
+    {272, CameraType::FixedSpeed, 6, 1019},
+    {273, CameraType::FixedSpeed, 6, 1025},
+    {274, CameraType::FixedSpeed, 2, 1031},
+    {275, CameraType::MobileSpeed, 2, 1033},
+    {276, CameraType::MobileSpeed, 4, 1035},
+    {277, CameraType::MobileSpeed, 5, 1039},
+    {278, CameraType::MobileSpeed, 2, 1044},
+    {279, CameraType::MobileSpeed, 2, 1046},
+    {280, CameraType::AverageSpeed, 3, 1048},
+    {281, CameraType::AverageSpeed, 3, 1051},
+    {282, CameraType::AverageSpeed, 2, 1054},
+    {283, CameraType::AverageSpeed, 2, 1056},
+    {284, CameraType::AverageSpeed, 2, 1058},
+    {285, CameraType::AverageSpeed, 2, 1060},
+    {286, CameraType::AverageSpeed, 2, 1062},
+    {287, CameraType::AverageSpeed, 2, 1064},
+    {288, CameraType::AverageSpeed, 2, 1066},
+    {289, CameraType::AverageSpeed, 2, 1068},
+    {290, CameraType::AverageSpeed, 2, 1070},
+    {291, CameraType::AverageSpeed, 2, 1072},
+    {292, CameraType::LaserSpeed, 2, 1074},
+    {293, CameraType::LaserSpeed, 2, 1076},
+    {294, CameraType::LaserSpeed, 2, 1078},
+    {295, CameraType::LaserSpeed, 4, 1080},
+    {296, CameraType::LaserSpeed, 4, 1084},
+    {297, CameraType::LaserSpeed, 4, 1088},
+    {298, CameraType::LaserSpeed, 4, 1092},
+    {299, CameraType::LaserSpeed, 2, 1096},
+    {300, CameraType::LaserSpeed, 2, 1098},
+    {301, CameraType::LaserSpeed, 2, 1100},
+    {302, CameraType::LaserSpeed, 5, 1102},
+    {303, CameraType::LaserSpeed, 4, 1107},
+    {304, CameraType::LaserSpeed, 4, 1111},
+    {305, CameraType::LaserSpeed, 6, 1115},
+    {306, CameraType::LaserSpeed, 2, 1121},
+    {307, CameraType::LaserSpeed, 2, 1123},
+    {308, CameraType::LaserSpeed, 2, 1125},
+    {309, CameraType::LaserSpeed, 2, 1127},
+    {310, CameraType::LaserSpeed, 5, 1129},
+    {311, CameraType::LaserSpeed, 6, 1134},
+    {312, CameraType::LaserSpeed, 3, 1140},
+    {313, CameraType::LaserSpeed, 3, 1143},
+    {314, CameraType::LaserSpeed, 3, 1146},
+    {315, CameraType::LaserSpeed, 3, 1149},
+    {316, CameraType::LaserSpeed, 2, 1152},
+    {317, CameraType::LaserSpeed, 2, 1154},
+    {318, CameraType::LaserSpeed, 3, 1156},
+    {319, CameraType::LaserSpeed, 5, 1159},
+    {320, CameraType::LaserSpeed, 3, 1164},
+    {321, CameraType::LaserSpeed, 2, 1167},
+    {322, CameraType::LaserSpeed, 2, 1169},
+    {323, CameraType::LaserSpeed, 4, 1171},
+    {324, CameraType::LaserSpeed, 2, 1175},
+    {325, CameraType::LaserSpeed, 2, 1177},
+    {326, CameraType::LaserSpeed, 2, 1179},
+    {327, CameraType::LaserSpeed, 5, 1181},
+    {328, CameraType::LaserSpeed, 5, 1186},
+    {329, CameraType::LaserSpeed, 2, 1191},
+    {330, CameraType::LaserSpeed, 3, 1193},
+    {331, CameraType::LaserSpeed, 3, 1196},
+    {332, CameraType::LaserSpeed, 2, 1199},
+    {333, CameraType::LaserSpeed, 3, 1201},
+    {334, CameraType::LaserSpeed, 5, 1204},
+    {335, CameraType::LaserSpeed, 3, 1209},
+    {336, CameraType::LaserSpeed, 2, 1212},
+    {337, CameraType::LaserSpeed, 2, 1214},
+    {338, CameraType::LaserSpeed, 4, 1216},
+    {339, CameraType::LaserSpeed, 2, 1220},
+    {340, CameraType::LaserSpeed, 3, 1222},
+    {341, CameraType::LaserSpeed, 2, 1225},
+    {342, CameraType::Violation, 2, 1227},
+    {343, CameraType::Violation, 2, 1229},
+    {344, CameraType::Violation, 4, 1231},
+    {345, CameraType::Violation, 5, 1235},
+    {346, CameraType::Violation, 2, 1240},
+    {347, CameraType::Violation, 5, 1242},
+    {348, CameraType::Violation, 5, 1247},
+    {349, CameraType::Violation, 2, 1252},
+    {350, CameraType::Violation, 5, 1254},
+    {5001, CameraType::FixedSpeed, 2, 1259},
+    {5002, CameraType::FixedSpeed, 5, 1261},
+    {5003, CameraType::FixedSpeed, 2, 1266},
+    {5004, CameraType::FixedSpeed, 11, 1268},
+    {5005, CameraType::FixedSpeed, 7, 1279},
+    {5006, CameraType::FixedSpeed, 4, 1286},
+    {5007, CameraType::FixedSpeed, 2, 1290},
+    {5008, CameraType::FixedSpeed, 2, 1292},
+    {5009, CameraType::FixedSpeed, 2, 1294},
+    {5010, CameraType::RedLight, 3, 1296},
+    {5011, CameraType::RedLight, 3, 1299},
+    {5012, CameraType::FixedSpeed, 3, 1302},
+    {5013, CameraType::RedLight, 2, 1305},
+    {5014, CameraType::RedLight, 4, 1307},
+    {5015, CameraType::RedLight, 5, 1311},
+    {5016, CameraType::FixedSpeed, 5, 1316},
+    {5017, CameraType::FixedSpeed, 2, 1321},
+    {5018, CameraType::FixedSpeed, 2, 1323},
+    {5019, CameraType::FixedSpeed, 5, 1325},
+    {5020, CameraType::FixedSpeed, 3, 1330},
+    {5021, CameraType::FixedSpeed, 2, 1333},
+    {5022, CameraType::FixedSpeed, 2, 1335},
+    {5023, CameraType::FixedSpeed, 2, 1337},
+    {5024, CameraType::FixedSpeed, 5, 1339},
+    {5025, CameraType::RedLight, 6, 1344},
+    {5026, CameraType::RedLight, 3, 1350},
+    {5027, CameraType::FixedSpeed, 4, 1353},
+    {5028, CameraType::FixedSpeed, 5, 1357},
+    {5029, CameraType::FixedSpeed, 4, 1362},
+    {5030, CameraType::FixedSpeed, 3, 1366},
+    {5031, CameraType::RedLight, 3, 1369},
+    {5032, CameraType::FixedSpeed, 7, 1372},
 };

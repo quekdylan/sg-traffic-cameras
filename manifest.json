@@ -1,9 +1,9 @@
 {
-  "version": 20261209,
-  "updated": "2026-12-09",
+  "version": 20261211,
+  "updated": "2026-12-11",
   "spf_checked": "2026-12-02",
   "cameras": 382,
-  "path_points": 1380,
+  "path_points": 1379,
   "files": {
     "data/buslanes.json": {
       "bytes": 91592,
@@ -18,24 +18,24 @@
       "sha256": "41d738f77adafd82be303b5c046b88e7e2ea6a56d316f8df05b67ad46e1c83db"
     },
     "data/cameras.csv": {
-      "bytes": 67284,
-      "sha256": "29b38a6a5ab84cf8ac11b54c75b79649a3a80c2fc58654b9455e5f3238dee1bb"
+      "bytes": 67266,
+      "sha256": "70df61eaba196b2572d29a6b73fc0d041c819a97fa21daf9f0bfbae87edd02f0"
     },
     "data/cameras.json": {
-      "bytes": 79955,
-      "sha256": "e13f49662532392b62cd8905a9039e5b9818d0de1cf021260af629d90b73c5a7"
+      "bytes": 79936,
+      "sha256": "cc003281186bc2f2232b0483e4b2b0871a9bf1249c5f5b2845e93d45c7f0190b"
     },
     "data/my_cameras.json": {
       "bytes": 8707,
       "sha256": "897fdbe5c9835e5e696c0ee34777b78015dceb2bc52269a1503ddd2cab37663e"
     },
     "data/camera_data.h": {
-      "bytes": 52860,
-      "sha256": "01d9bacce35671b19545a503692bc1e3275f781b3c576603da8293e87664b298"
+      "bytes": 52837,
+      "sha256": "4d1ee3970374593e433c4bfbb8c4bb7e3614b1fcae1f27a529428e5bed3fc3eb"
     },
     "data/cameras.bin": {
-      "bytes": 13344,
-      "sha256": "af3d93eeedfcaefdf125beb90f6658c7224a67260fd9d9fa16a5e2294ad71685"
+      "bytes": 13336,
+      "sha256": "7a81e745db056ef4eb6768e9421fd90a7e3af52a5cfe0fe1dedd2a8c6b1d7921"
     }
   },
   "max_id": 350,
