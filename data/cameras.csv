@@ -143,7 +143,7 @@ id,type,category,location,lat,lon,bearing_deg,path_length_m,path_points,path,cou
 142,1,Red light,Seletar Aerospace Way by TPE twds Sengkang West Road,1.401701,103.868895,178,400,3,1.405300 103.868719;1.404495 103.868878;1.401701 103.868974,SG
 143,1,Red light,Sembawang Dr by Admiralty Dr twds Sembawang Way,1.451002,103.817693,157,398,6,1.453527 103.815377;1.453274 103.815605;1.452771 103.816710;1.452673 103.816844;1.452210 103.817164;1.450995 103.817677,SG
 144,1,Red light,Sembawang Dr by Sembawang Vista twds Admiralty Rd West,1.446736,103.819465,337,399,2,1.443376 103.820794;1.446713 103.819409,SG
-145,1,Red light,Sembawang Way by Sembawang Dr twds Woodlands Ave 10,1.44901,103.81823,77,397,2,1.448193 103.814729;1.449008 103.818231,SG
+145,1,Red light,Sembawang Way by Sembawang Dr twds Woodlands Ave 10,1.44901,103.81823,255,309,3,1.449692 103.821294;1.449376 103.819948;1.449016 103.818585,SG
 146,1,Red light,Sengkang Central by Sengkang East Ave twds Compassvale Bow,1.386838,103.893998,197,224,2,1.388789 103.894535;1.386850 103.893956,SG
 147,1,Red light,Sengkang East Ave by Rivervale Dr twds Rivervale Link,1.381583,103.902021,262,140,3,1.381665 103.903289;1.381671 103.903012;1.381539 103.902028,SG
 148,1,Red light,Sengkang East Ave by Sengkang Central twds Sengkang East Rd,1.386635,103.894076,289,398,5,1.384432 103.896871;1.385662 103.895764;1.385879 103.895519;1.386228 103.894983;1.386549 103.894058,SG
