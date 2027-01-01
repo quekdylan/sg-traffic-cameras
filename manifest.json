@@ -1,9 +1,9 @@
 {
-  "version": 20261213,
-  "updated": "2026-12-11",
-  "spf_checked": "2026-12-02",
-  "cameras": 382,
-  "path_points": 1383,
+  "version": 20270101,
+  "updated": "2027-01-01",
+  "spf_checked": "2027-01-01",
+  "cameras": 381,
+  "path_points": 1380,
   "files": {
     "data/buslanes.json": {
       "bytes": 91592,
@@ -18,24 +18,24 @@
       "sha256": "41d738f77adafd82be303b5c046b88e7e2ea6a56d316f8df05b67ad46e1c83db"
     },
     "data/cameras.csv": {
-      "bytes": 67347,
-      "sha256": "fa2ec9b90f6e685bb6a12f2f85dfec6801d7519349aa99669a03b196b3d06185"
+      "bytes": 67188,
+      "sha256": "134c1faebe87a1295cecafc47c32c1175c43a3084c334dbbb571aa9e051507c6"
     },
     "data/cameras.json": {
-      "bytes": 80024,
-      "sha256": "0d608399ac31ee3ff3226a1964e85b91bdbf036f1f20279e1c5f22bb9e59cb3a"
+      "bytes": 79812,
+      "sha256": "32d94300bb2407520f75408d187060a71bd66076fb8d4d5d606678fbf4c7e856"
     },
     "data/my_cameras.json": {
       "bytes": 8707,
       "sha256": "897fdbe5c9835e5e696c0ee34777b78015dceb2bc52269a1503ddd2cab37663e"
     },
     "data/camera_data.h": {
-      "bytes": 52927,
-      "sha256": "439b5bae20ba10d1c26461910c8fdcac5463dc06b7155ab5c9420344cc1f04ef"
+      "bytes": 52805,
+      "sha256": "55e6e15f238be02b6acb7b4e54551ea32373d12b180a589e883d8c67d613c789"
     },
     "data/cameras.bin": {
-      "bytes": 13368,
-      "sha256": "7bded7a11e9fec30cd7e07d261b2e09a1de4c72e9cee9538ca6363662329e0cc"
+      "bytes": 13338,
+      "sha256": "bda6ee0443feeae0bfde29a8feb999faf69a43aa84e4c401c379e0682a6335fd"
     }
   },
   "max_id": 350,
@@ -51,6 +51,6 @@
       "holidays": "2026-07-03T16:04:00+08:00"
     }
   },
-  "cameras_sg": 350,
+  "cameras_sg": 349,
   "cameras_my": 32
 }

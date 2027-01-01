@@ -1,6 +1,6 @@
-Published 0 new camera(s) and updated 1 path(s).
+SPF check 2027-01-01: 350 cameras on the SPF pages.
 
-Path updated:
-- #212 Red light: West Coast H'way by Wholesale Centre twds Pasir Panjang Rd (1.288351, 103.776435)
+Waiting for a path review in the editor:
+- #238 Red light: Yishun Ave 6 by Yishun St 42 twds Yishun Ave 1 (1.429447, 103.849504), moved from (1.4374571, 103.8309596)
 
-0 camera(s) still waiting for review.
+1 camera(s) waiting for review in total.
