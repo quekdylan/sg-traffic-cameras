@@ -27,11 +27,11 @@ struct BusLaneStretch {
     uint8_t reserved;
 };
 
-static constexpr uint32_t kBusLaneDataVersion = 20261202;  // manifest.json buslanes.version
+static constexpr uint32_t kBusLaneDataVersion = 20270101;  // manifest.json buslanes.version
 static constexpr uint16_t kBusLaneScheduleCount = 3;
-static constexpr uint16_t kBusLaneHolidayCount = 38;
+static constexpr uint16_t kBusLaneHolidayCount = 26;
 static constexpr uint16_t kBusLaneStretchCount = 538;
-static constexpr uint32_t kBusLanePointCount = 2262;
+static constexpr uint32_t kBusLanePointCount = 2263;
 
 static const BusLaneSchedule kBusLaneSchedules[kBusLaneScheduleCount] = {
     {0x1F, 1, 2, 0, {450, 1020}, {570, 1200}},  // Normal bus lane
@@ -41,11 +41,10 @@ static const BusLaneSchedule kBusLaneSchedules[kBusLaneScheduleCount] = {
 
 // yyyymmdd
 static const uint32_t kBusLaneHolidays[kBusLaneHolidayCount] = {
-    20250101, 20250129, 20250130, 20250331, 20250418, 20250501, 20250503, 20250512,
-    20250607, 20250809, 20251020, 20251225, 20260101, 20260217, 20260218, 20260321,
-    20260403, 20260501, 20260527, 20260531, 20260601, 20260809, 20260810, 20261108,
-    20261109, 20261225, 20270101, 20270206, 20270207, 20270208, 20270310, 20270326,
-    20270501, 20270517, 20270520, 20270809, 20271028, 20271225,
+    20260101, 20260217, 20260218, 20260321, 20260403, 20260501, 20260527, 20260531,
+    20260601, 20260809, 20260810, 20261108, 20261109, 20261225, 20270101, 20270206,
+    20270207, 20270208, 20270310, 20270326, 20270501, 20270517, 20270520, 20270809,
+    20271028, 20271225,
 };
 
 static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
@@ -98,7 +97,7 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1283550, 103819412}, {1283918, 103818180}, {1284908, 103814467},  // #47
     {1283896, 103845657}, {1284818, 103844156},  // #48
     {1284795, 103853097}, {1285791, 103853531}, {1286394, 103853711}, {1289261, 103854266}, {1290518, 103854552},  // #49
-    {1284936, 103801798}, {1285086, 103801994}, {1285647, 103802350}, {1286407, 103802778}, {1286761, 103803061}, {1286930, 103803282}, {1287345, 103803942}, {1287464, 103804019}, {1287593, 103804053}, {1287742, 103804053}, {1287872, 103804005}, {1288632, 103803247},  // #50
+    {1284936, 103801798}, {1285086, 103801994}, {1285647, 103802350}, {1286407, 103802778}, {1286761, 103803061}, {1286930, 103803282}, {1287345, 103803942}, {1287522, 103804047}, {1287599, 103804070}, {1287742, 103804053}, {1287872, 103804005}, {1288632, 103803247},  // #50
     {1284980, 103814197}, {1285724, 103811416}, {1285860, 103810510},  // #51
     {1285003, 103814467}, {1283802, 103818941},  // #52
     {1285378, 103844480}, {1285019, 103844151},  // #53
@@ -114,7 +113,7 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1287145, 103813977}, {1287464, 103814326},  // #63
     {1287198, 103846004}, {1286551, 103845459},  // #64
     {1287288, 103823708}, {1286991, 103824070},  // #65
-    {1287390, 103804299}, {1286900, 103803484}, {1286658, 103803174}, {1286468, 103803020}, {1284501, 103801871}, {1283541, 103801381}, {1283314, 103801315}, {1283039, 103801311}, {1282757, 103801394}, {1281570, 103802007},  // #66
+    {1287388, 103804300}, {1286900, 103803484}, {1286658, 103803174}, {1286468, 103803020}, {1284501, 103801871}, {1283541, 103801381}, {1283314, 103801315}, {1283039, 103801311}, {1282757, 103801394}, {1281570, 103802007},  // #66
     {1287417, 103835133}, {1286134, 103834868},  // #67
     {1287592, 103846096}, {1288557, 103846929}, {1290044, 103848120},  // #68
     {1288010, 103848696}, {1287989, 103848654}, {1287630, 103848426}, {1286617, 103847867},  // #69
@@ -129,8 +128,8 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1289973, 103848267}, {1288563, 103847164}, {1287442, 103846208},  // #78
     {1290198, 103833233}, {1290612, 103833021},  // #79
     {1290264, 103848309}, {1290655, 103848590}, {1291492, 103849045}, {1291966, 103849286}, {1293219, 103849842}, {1294520, 103850537}, {1295138, 103851063}, {1296393, 103852232}, {1297706, 103853317},  // #80
-    {1290400, 103801595}, {1288703, 103803323}, {1287949, 103804126}, {1287903, 103804230},  // #81
-    {1290572, 103832951}, {1290802, 103832907}, {1291037, 103832763}, {1292375, 103831633}, {1292568, 103831519}, {1294000, 103831014}, {1295470, 103830400},  // #82
+    {1290400, 103801595}, {1288703, 103803323}, {1287949, 103804126}, {1287920, 103804192},  // #81
+    {1290572, 103832951}, {1290802, 103832907}, {1291037, 103832763}, {1292339, 103831664}, {1292568, 103831519}, {1294000, 103831014}, {1295470, 103830400},  // #82
     {1290722, 103801002}, {1290832, 103800966}, {1291513, 103800291}, {1291981, 103799882}, {1292900, 103799318},  // #83
     {1291146, 103834104}, {1289653, 103834924},  // #84
     {1291158, 103854949}, {1290108, 103854606}, {1286137, 103853837}, {1285746, 103853714}, {1284712, 103853256}, {1283188, 103852686}, {1282715, 103852385},  // #85
@@ -166,12 +165,12 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1299231, 103803996}, {1299650, 103803530},  // #115
     {1299790, 103841485}, {1299996, 103840469},  // #116
     {1299966, 103843169}, {1298764, 103846773}, {1298690, 103847275},  // #117
-    {1300072, 103840193}, {1300817, 103836815}, {1300773, 103836566}, {1300666, 103836301}, {1300286, 103835943}, {1300185, 103835700},  // #118
+    {1300072, 103840193}, {1300817, 103836815}, {1300773, 103836566}, {1300666, 103836301}, {1300286, 103835943}, {1300217, 103835693},  // #118
     {1300241, 103800574}, {1300374, 103800481}, {1301067, 103799699}, {1303232, 103797192}, {1303593, 103796867}, {1305606, 103794666}, {1305975, 103794220}, {1306475, 103793422},  // #119
     {1300287, 103851559}, {1298586, 103850120},  // #120
     {1300459, 103855771}, {1298561, 103854199},  // #121
-    {1300470, 103834734}, {1300758, 103834369}, {1302270, 103832878}, {1302854, 103832228},  // #122
-    {1300481, 103857201}, {1299845, 103856632}, {1297809, 103855125},  // #123
+    {1300481, 103857201}, {1299845, 103856632}, {1297809, 103855125},  // #122
+    {1300484, 103834739}, {1300758, 103834369}, {1302270, 103832878}, {1302854, 103832228},  // #123
     {1300676, 103902152}, {1300773, 103902372}, {1302748, 103905222}, {1303297, 103906065}, {1303656, 103906511},  // #124
     {1300750, 103855860}, {1301859, 103856816},  // #125
     {1301825, 103850037}, {1303292, 103850057}, {1303540, 103850084}, {1303935, 103850189},  // #126
@@ -210,7 +209,7 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1307902, 103786467}, {1308073, 103787508},  // #159
     {1307902, 103790864}, {1307948, 103790809}, {1308188, 103790135}, {1308240, 103789675},  // #160
     {1307941, 103787559}, {1307636, 103786120}, {1307607, 103785930}, {1307594, 103785297}, {1307669, 103784898}, {1307823, 103784455}, {1307937, 103784201}, {1308555, 103783120},  // #161
-    {1308047, 103863712}, {1307970, 103863514}, {1306219, 103861647}, {1305115, 103860380},  // #162
+    {1308045, 103863714}, {1308023, 103863602}, {1307970, 103863514}, {1306219, 103861647}, {1305115, 103860380},  // #162
     {1308135, 103787859}, {1308317, 103788839}, {1308382, 103789359},  // #163
     {1308231, 103789344}, {1308142, 103788595}, {1308004, 103787908},  // #164
     {1308265, 103864095}, {1307296, 103864309}, {1306904, 103864507},  // #165
@@ -300,12 +299,12 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1322512, 103863919}, {1324483, 103865437}, {1325509, 103866302}, {1325786, 103866459},  // #249
     {1322565, 103923294}, {1321418, 103919982},  // #250
     {1322662, 103891118}, {1321012, 103891464}, {1320451, 103891607},  // #251
-    {1322852, 103923509}, {1323146, 103924667}, {1323553, 103926858}, {1323612, 103926963},  // #252
+    {1322852, 103923509}, {1323146, 103924667}, {1323553, 103926858}, {1323603, 103926945},  // #252
     {1323305, 103747379}, {1323159, 103747927},  // #253
     {1323390, 103927192}, {1323064, 103925207}, {1322831, 103924163}, {1322658, 103923587},  // #254
     {1323555, 103881287}, {1322408, 103881513}, {1319190, 103881917}, {1318684, 103881955},  // #255
     {1323708, 103890638}, {1323792, 103890660}, {1324277, 103890655}, {1326038, 103890298}, {1326232, 103890189},  // #256
-    {1323738, 103927679}, {1323715, 103927903}, {1324033, 103929425}, {1324204, 103930430}, {1324310, 103931767},  // #257
+    {1323733, 103927632}, {1323692, 103927786}, {1324033, 103929425}, {1324204, 103930430}, {1324310, 103931767},  // #257
     {1323980, 103931447}, {1323999, 103931317}, {1323746, 103929471}, {1323493, 103927806}, {1323450, 103927737},  // #258
     {1324002, 103867468}, {1323464, 103867147}, {1320626, 103865244},  // #259
     {1324035, 103890843}, {1323257, 103890995},  // #260
@@ -465,7 +464,7 @@ static const BusLanePoint kBusLanePoints[kBusLanePointCount] = {
     {1354857, 103768914}, {1355099, 103768867}, {1355684, 103768634}, {1356061, 103768425}, {1357170, 103767640}, {1357524, 103767508}, {1357929, 103767444},  // #414
     {1354995, 103874368}, {1353951, 103875275},  // #415
     {1355518, 103868212}, {1355573, 103868703}, {1355736, 103871202},  // #416
-    {1355537, 103870600}, {1355455, 103869024}, {1355379, 103868374}, {1355343, 103868313},  // #417
+    {1355537, 103870600}, {1355455, 103869024}, {1355415, 103868655}, {1355330, 103868238},  // #417
     {1355569, 103873658}, {1355273, 103874093}, {1355015, 103874350},  // #418
     {1355573, 103871236}, {1355524, 103870588},  // #419
     {1355580, 103873303}, {1355651, 103873070}, {1355664, 103872889}, {1355592, 103871548},  // #420
@@ -711,8 +710,8 @@ static const BusLaneStretch kBusLaneStretches[kBusLaneStretchCount] = {
     {420, 8, 0, 0},  // #119 Commonwealth Avenue
     {428, 2, 2, 0},  // #120 Bencoolen Street
     {430, 2, 1, 0},  // #121 Victoria Street
-    {432, 4, 1, 0},  // #122 Orchard Boulevard
-    {436, 3, 1, 0},  // #123 North Bridge Road
+    {432, 3, 1, 0},  // #122 North Bridge Road
+    {435, 4, 1, 0},  // #123 Orchard Boulevard
     {439, 5, 0, 0},  // #124 Marine Parade Road
     {444, 2, 1, 0},  // #125 Victoria Street
     {446, 4, 0, 0},  // #126 Selegie Road
@@ -751,381 +750,381 @@ static const BusLaneStretch kBusLaneStretches[kBusLaneStretchCount] = {
     {579, 2, 0, 0},  // #159 Commonwealth Avenue West
     {581, 4, 0, 0},  // #160 Commonwealth Avenue West
     {585, 8, 0, 0},  // #161 Commonwealth Avenue West
-    {593, 4, 1, 0},  // #162 Kallang Road
-    {597, 3, 0, 0},  // #163 Commonwealth Avenue West
-    {600, 3, 0, 0},  // #164 Commonwealth Avenue West
-    {603, 3, 1, 0},  // #165 Crawford Street
-    {606, 2, 0, 0},  // #166 Holland Road
-    {608, 5, 0, 0},  // #167 Commonwealth Avenue West
-    {613, 10, 0, 0},  // #168 Commonwealth Avenue West
-    {623, 13, 0, 0},  // #169 Commonwealth Avenue West
-    {636, 7, 0, 0},  // #170 Marine Parade Road
-    {643, 3, 1, 0},  // #171 Kallang Road
-    {646, 6, 0, 0},  // #172 Bukit Timah Road
-    {652, 2, 0, 0},  // #173 Commonwealth Avenue West
-    {654, 2, 0, 0},  // #174 Jalan Besar
-    {656, 6, 1, 0},  // #175 Kallang Road
-    {662, 5, 0, 0},  // #176 Clementi Road
-    {667, 9, 0, 0},  // #177 Commonwealth Avenue West
-    {676, 2, 0, 0},  // #178 Bukit Timah Road
-    {678, 10, 1, 0},  // #179 Kallang Road
-    {688, 3, 0, 0},  // #180 Bukit Timah Road
-    {691, 2, 0, 0},  // #181 Jalan Besar
-    {693, 5, 1, 0},  // #182 Geylang Road
-    {698, 3, 0, 0},  // #183 Bukit Timah Road
-    {701, 3, 0, 0},  // #184 Jalan Besar
-    {704, 6, 1, 0},  // #185 Sims Avenue
-    {710, 3, 2, 0},  // #186 Serangoon Road
-    {713, 4, 0, 0},  // #187 Commonwealth Avenue West
-    {717, 13, 0, 0},  // #188 Commonwealth Avenue West
-    {730, 2, 0, 0},  // #189 Benoi Road
-    {732, 11, 0, 0},  // #190 Commonwealth Avenue West
-    {743, 5, 0, 0},  // #191 Commonwealth Avenue West
-    {748, 6, 1, 0},  // #192 Geylang Road
-    {754, 7, 1, 0},  // #193 Sims Avenue
-    {761, 3, 0, 0},  // #194 Clementi Road
-    {764, 2, 0, 0},  // #195 Holland Road
-    {766, 2, 0, 0},  // #196 Geylang Road
-    {768, 4, 0, 0},  // #197 Thomson Road
-    {772, 2, 0, 0},  // #198 Geylang Road
-    {774, 2, 0, 0},  // #199 Aljunied Road
-    {776, 4, 0, 0},  // #200 Paya Lebar Road
-    {780, 2, 0, 0},  // #201 West Coast Road
-    {782, 3, 0, 0},  // #202 Sims Avenue
-    {785, 4, 0, 0},  // #203 Aljunied Road
-    {789, 8, 0, 0},  // #204 Commonwealth Avenue West
-    {797, 2, 0, 0},  // #205 Sims Avenue
-    {799, 5, 0, 0},  // #206 Commonwealth Avenue West
-    {804, 2, 0, 0},  // #207 Serangoon Road
-    {806, 7, 0, 0},  // #208 Sims Avenue
-    {813, 2, 0, 0},  // #209 Bendemeer Road
-    {815, 4, 0, 0},  // #210 Clementi Road
-    {819, 4, 0, 0},  // #211 Paya Lebar Road
-    {823, 5, 0, 0},  // #212 Sims Avenue
-    {828, 2, 0, 0},  // #213 Thomson Road
-    {830, 4, 0, 0},  // #214 Clementi Road
-    {834, 4, 0, 0},  // #215 Changi Road
-    {838, 2, 0, 0},  // #216 Ayer Rajah Expressway (AYE)
-    {840, 2, 0, 0},  // #217 Thomson Road
-    {842, 2, 0, 0},  // #218 Changi Road
-    {844, 4, 0, 0},  // #219 Aljunied Road
-    {848, 2, 0, 0},  // #220 Changi Road
-    {850, 2, 0, 0},  // #221 Holland Road
-    {852, 2, 0, 0},  // #222 Dunearn Road
-    {854, 4, 0, 0},  // #223 Serangoon Road
-    {858, 3, 0, 0},  // #224 Thomson Road
-    {861, 6, 0, 0},  // #225 Commonwealth Avenue West
-    {867, 3, 0, 0},  // #226 Clementi Road
-    {870, 6, 0, 0},  // #227 Aljunied Road
-    {876, 8, 0, 0},  // #228 Thomson Road
-    {884, 2, 0, 0},  // #229 Changi Road
-    {886, 4, 0, 0},  // #230 Clementi Road
-    {890, 3, 0, 0},  // #231 Commonwealth Avenue West
-    {893, 3, 0, 0},  // #232 Jalan Eunos
-    {896, 3, 0, 0},  // #233 Changi Road
-    {899, 2, 0, 0},  // #234 Dunearn Road
-    {901, 3, 0, 0},  // #235 Paya Lebar Road
-    {904, 3, 0, 0},  // #236 Paya Lebar Road
-    {907, 3, 0, 0},  // #237 Bendemeer Road
-    {910, 3, 0, 0},  // #238 Ulu Pandan Road
-    {913, 9, 0, 0},  // #239 Sims Avenue East
-    {922, 2, 0, 0},  // #240 Ulu Pandan Road
-    {924, 4, 0, 0},  // #241 Changi Road
-    {928, 3, 0, 0},  // #242 Clementi Road
-    {931, 7, 0, 0},  // #243 Sims Avenue East
-    {938, 3, 0, 0},  // #244 New Upper Changi Road
-    {941, 2, 0, 0},  // #245 Jalan Eunos
-    {943, 9, 0, 0},  // #246 Clementi Road
-    {952, 11, 0, 0},  // #247 Clementi Road
-    {963, 7, 0, 0},  // #248 Thomson Road
-    {970, 4, 0, 0},  // #249 Serangoon Road
-    {974, 2, 0, 0},  // #250 New Upper Changi Road
-    {976, 3, 0, 0},  // #251 Paya Lebar Road
-    {979, 4, 0, 0},  // #252 New Upper Changi Road
-    {983, 2, 0, 0},  // #253 Ayer Rajah Expressway
-    {985, 4, 0, 0},  // #254 New Upper Changi Road
-    {989, 4, 0, 0},  // #255 Aljunied Road
-    {993, 5, 0, 0},  // #256 Paya Lebar Road
-    {998, 5, 0, 0},  // #257 New Upper Changi Road
-    {1003, 5, 0, 0},  // #258 New Upper Changi Road
-    {1008, 3, 0, 0},  // #259 Bendemeer Road
-    {1011, 2, 0, 0},  // #260 Paya Lebar Road
-    {1013, 2, 0, 0},  // #261 Aljunied Road
-    {1015, 2, 0, 0},  // #262 New Upper Changi Road
-    {1017, 4, 0, 0},  // #263 New Upper Changi Road
-    {1021, 2, 0, 0},  // #264 New Upper Changi Road
-    {1023, 3, 0, 0},  // #265 New Upper Changi Road
-    {1026, 2, 0, 0},  // #266 New Upper Changi Road
-    {1028, 3, 0, 0},  // #267 Thomson Road
-    {1031, 2, 0, 0},  // #268 Benoi Road
-    {1033, 2, 0, 0},  // #269 Aljunied Road
-    {1035, 4, 0, 0},  // #270 New Upper Changi Road
-    {1039, 4, 0, 0},  // #271 Aljunied Road
-    {1043, 2, 0, 0},  // #272 Jalan Eunos
-    {1045, 3, 0, 0},  // #273 New Upper Changi Road
-    {1048, 4, 0, 0},  // #274 Paya Lebar Road
-    {1052, 13, 0, 0},  // #275 Clementi Road
-    {1065, 5, 0, 0},  // #276 New Upper Changi Road
-    {1070, 4, 0, 0},  // #277 Paya Lebar Road
-    {1074, 2, 0, 0},  // #278 Dunearn Road
-    {1076, 2, 0, 0},  // #279 Bukit Timah Road
-    {1078, 9, 0, 0},  // #280 Clementi Road
-    {1087, 3, 0, 0},  // #281 New Upper Changi Road
-    {1090, 5, 0, 0},  // #282 Jalan Eunos
-    {1095, 2, 0, 0},  // #283 Jalan Eunos
-    {1097, 12, 0, 0},  // #284 Circuit Road
-    {1109, 3, 0, 0},  // #285 Aljunied Road
-    {1112, 3, 0, 0},  // #286 Bendemeer Road
-    {1115, 6, 0, 0},  // #287 MacPherson Road
-    {1121, 2, 0, 0},  // #288 New Upper Changi Road
-    {1123, 2, 0, 0},  // #289 New Upper Changi Road
-    {1125, 4, 0, 0},  // #290 Jurong Town Hall Road
-    {1129, 6, 0, 0},  // #291 Thomson Road
-    {1135, 10, 0, 0},  // #292 Upper Changi Road East
-    {1145, 7, 0, 0},  // #293 Jalan Eunos
-    {1152, 3, 0, 0},  // #294 Eunos Link
-    {1155, 2, 0, 0},  // #295 Dunearn Road
-    {1157, 2, 0, 0},  // #296 Toh Tuck Avenue
-    {1159, 2, 0, 0},  // #297 Thomson Road
-    {1161, 2, 0, 0},  // #298 Toh Tuck Avenue
-    {1163, 4, 0, 0},  // #299 Aljunied Road
-    {1167, 5, 0, 0},  // #300 Jurong Town Hall Road
-    {1172, 3, 0, 0},  // #301 Lorong 6 Toa Payoh
-    {1175, 3, 0, 0},  // #302 MacPherson Road
-    {1178, 5, 0, 0},  // #303 Lorong 6 Toa Payoh
-    {1183, 4, 0, 0},  // #304 MacPherson Road
-    {1187, 2, 0, 0},  // #305 Jurong Town Hall Road
-    {1189, 2, 0, 0},  // #306 Bukit Timah Road
-    {1191, 3, 0, 0},  // #307 Upper Serangoon Road
-    {1194, 3, 0, 0},  // #308 Lorong 6 Toa Payoh
-    {1197, 3, 0, 0},  // #309 Bedok North Avenue 3
-    {1200, 3, 0, 0},  // #310 Jurong Town Hall Road
-    {1203, 3, 0, 0},  // #311 Paya Lebar Road
-    {1206, 5, 0, 0},  // #312 Eunos Link
-    {1211, 4, 0, 0},  // #313 Toh Tuck Avenue
-    {1215, 11, 0, 0},  // #314 Thomson Road
-    {1226, 4, 0, 0},  // #315 Eunos Link
-    {1230, 6, 0, 0},  // #316 Upper Changi Road East
-    {1236, 4, 0, 0},  // #317 Upper Serangoon Road
-    {1240, 2, 0, 0},  // #318 Toh Tuck Avenue
-    {1242, 3, 0, 0},  // #319 Jurong Town Hall Road
-    {1245, 10, 0, 0},  // #320 Jurong Town Hall Road
-    {1255, 2, 0, 0},  // #321 Toh Tuck Avenue
-    {1257, 3, 0, 0},  // #322 Upper Paya Lebar Road
-    {1260, 4, 0, 0},  // #323 Upper Serangoon Road
-    {1264, 5, 0, 0},  // #324 Eunos Link
-    {1269, 7, 0, 0},  // #325 Clementi Road
-    {1276, 4, 0, 0},  // #326 Eunos Link
-    {1280, 4, 0, 0},  // #327 Upper Serangoon Road
-    {1284, 2, 0, 0},  // #328 Bedok North Avenue 3
-    {1286, 2, 0, 0},  // #329 Simei Avenue
-    {1288, 3, 0, 0},  // #330 Simei Avenue
-    {1291, 4, 0, 0},  // #331 Bedok North Avenue 3
-    {1295, 2, 0, 0},  // #332 Thomson Road
-    {1297, 8, 0, 0},  // #333 Thomson Road
-    {1305, 3, 0, 0},  // #334 Jurong West Street 64
-    {1308, 3, 0, 0},  // #335 Upper Serangoon Road
-    {1311, 4, 0, 0},  // #336 Eunos Link
-    {1315, 3, 0, 0},  // #337 Bedok North Avenue 3
-    {1318, 2, 0, 0},  // #338 Eunos Link
-    {1320, 2, 0, 0},  // #339 Boon Lay Way
-    {1322, 2, 0, 0},  // #340 Upper Serangoon Road
-    {1324, 6, 0, 0},  // #341 Upper Paya Lebar Road
-    {1330, 11, 0, 0},  // #342 Hougang Avenue 3
-    {1341, 2, 0, 0},  // #343 Jurong West Street 64
-    {1343, 2, 0, 0},  // #344 Boon Lay Way
-    {1345, 3, 0, 0},  // #345 Simei Avenue
-    {1348, 2, 0, 0},  // #346 Simei Avenue
-    {1350, 2, 0, 0},  // #347 Jurong East Central
-    {1352, 2, 0, 0},  // #348 Upper Paya Lebar Road
-    {1354, 2, 0, 0},  // #349 Jurong West Central 2
-    {1356, 3, 0, 0},  // #350 Upper Paya Lebar Road
-    {1359, 6, 0, 0},  // #351 Jalan Jurong Kechil
-    {1365, 15, 0, 0},  // #352 Jurong Town Hall Road
-    {1380, 2, 0, 0},  // #353 Upper Serangoon Road
-    {1382, 2, 0, 0},  // #354 Upper Serangoon Road
-    {1384, 4, 0, 0},  // #355 Simei Avenue
-    {1388, 2, 0, 0},  // #356 Jalan Boon Lay
-    {1390, 14, 0, 0},  // #357 Hougang Avenue 3
-    {1404, 2, 0, 0},  // #358 Jalan Boon Lay
-    {1406, 4, 0, 0},  // #359 Hougang Avenue 3
-    {1410, 2, 0, 0},  // #360 Jalan Anak Bukit
-    {1412, 5, 1, 0},  // #361 Braddell Road
-    {1417, 4, 0, 0},  // #362 Upper Serangoon Road
-    {1421, 9, 0, 0},  // #363 Braddell Road
-    {1430, 6, 0, 0},  // #364 Upper Paya Lebar Road
-    {1436, 2, 0, 0},  // #365 Braddell Road
-    {1438, 6, 0, 0},  // #366 Upper Thomson Road
-    {1444, 6, 0, 0},  // #367 Braddell Road
-    {1450, 8, 0, 0},  // #368 Upper Bukit Timah Road
-    {1458, 2, 0, 0},  // #369 Simei Avenue
-    {1460, 5, 0, 0},  // #370 Tampines Avenue 1
-    {1465, 9, 0, 0},  // #371 Tampines Avenue 1
-    {1474, 4, 0, 0},  // #372 Tampines Avenue 1
-    {1478, 3, 0, 0},  // #373 Hougang Avenue 3
-    {1481, 8, 0, 0},  // #374 Tampines Avenue 1
-    {1489, 9, 0, 0},  // #375 Hougang Avenue 3
-    {1498, 3, 0, 0},  // #376 Upper Serangoon Road
-    {1501, 3, 0, 0},  // #377 Upper Paya Lebar Road
-    {1504, 5, 0, 0},  // #378 Tampines Avenue 5
-    {1509, 3, 0, 0},  // #379 Tampines Avenue 2
-    {1512, 4, 0, 0},  // #380 Upper Paya Lebar Road
-    {1516, 4, 0, 0},  // #381 Tampines Avenue 2
-    {1520, 5, 0, 0},  // #382 Upper Paya Lebar Road
-    {1525, 4, 0, 0},  // #383 Tampines Avenue 2
-    {1529, 6, 0, 0},  // #384 Upper Bukit Timah Road
-    {1535, 3, 0, 0},  // #385 Upper Serangoon Road
-    {1538, 4, 0, 0},  // #386 Upper Serangoon Road
-    {1542, 4, 0, 0},  // #387 Upper Thomson Road
-    {1546, 2, 0, 0},  // #388 T2 Departure Drive
-    {1548, 6, 0, 0},  // #389 Tampines Avenue 1
-    {1554, 3, 0, 0},  // #390 Tampines Avenue 2
-    {1557, 7, 0, 0},  // #391 Upper Bukit Timah Road
-    {1564, 2, 0, 0},  // #392 Jurong West Avenue 2
-    {1566, 3, 0, 0},  // #393 Upper Serangoon Road
-    {1569, 2, 0, 0},  // #394 Tampines Avenue 2
-    {1571, 7, 0, 0},  // #395 Tampines Avenue 2
-    {1578, 2, 0, 0},  // #396 Upper Serangoon Road
-    {1580, 3, 0, 0},  // #397 Upper Thomson Road
-    {1583, 8, 0, 0},  // #398 Upper Paya Lebar Road
-    {1591, 2, 0, 0},  // #399 Upper Serangoon Road
-    {1593, 5, 0, 0},  // #400 Upper Paya Lebar Road
-    {1598, 9, 0, 0},  // #401 Tampines Avenue 5
-    {1607, 11, 0, 0},  // #402 Upper Thomson Road
-    {1618, 10, 0, 0},  // #403 Hougang Avenue 3
-    {1628, 6, 0, 0},  // #404 Tampines Avenue 2
-    {1634, 4, 0, 0},  // #405 Upper Serangoon Road
-    {1638, 5, 0, 0},  // #406 Upper Thomson Road
-    {1643, 5, 0, 0},  // #407 Upper Paya Lebar Road
-    {1648, 6, 0, 0},  // #408 Hougang Avenue 3
-    {1654, 2, 0, 0},  // #409 Marymount Road
-    {1656, 2, 0, 0},  // #410 Boundary Road
-    {1658, 2, 0, 0},  // #411 Upper Thomson Road
-    {1660, 2, 0, 0},  // #412 Upper Bukit Timah Road
-    {1662, 6, 0, 0},  // #413 Upper Serangoon Road
-    {1668, 7, 0, 0},  // #414 Upper Bukit Timah Road
-    {1675, 2, 0, 0},  // #415 Boundary Road
-    {1677, 3, 0, 0},  // #416 Boundary Road
-    {1680, 4, 0, 0},  // #417 Boundary Road
-    {1684, 3, 0, 0},  // #418 Boundary Road
-    {1687, 2, 0, 0},  // #419 Boundary Road
-    {1689, 4, 0, 0},  // #420 Boundary Road
-    {1693, 7, 0, 0},  // #421 Upper Thomson Road
-    {1700, 2, 0, 0},  // #422 Boundary Road
-    {1702, 2, 0, 0},  // #423 Tampines Avenue 7
-    {1704, 4, 0, 0},  // #424 Upper Serangoon Road
-    {1708, 11, 0, 0},  // #425 Upper Bukit Timah Road
-    {1719, 2, 0, 0},  // #426 Tampines Avenue 7
-    {1721, 4, 0, 0},  // #427 Hougang Avenue 3
-    {1725, 2, 0, 0},  // #428 Tampines Avenue 7
-    {1727, 12, 0, 0},  // #429 Upper Thomson Road
-    {1739, 9, 0, 0},  // #430 Upper Thomson Road
-    {1748, 11, 0, 0},  // #431 Upper Bukit Timah Road
-    {1759, 4, 0, 0},  // #432 Tampines Avenue 10
-    {1763, 2, 0, 0},  // #433 Upper Serangoon Road
-    {1765, 7, 0, 0},  // #434 Upper Serangoon Road
-    {1772, 7, 0, 0},  // #435 Hougang Avenue 3
-    {1779, 2, 0, 0},  // #436 Upper Serangoon Road
-    {1781, 10, 0, 0},  // #437 Upper Serangoon Road
-    {1791, 3, 0, 0},  // #438 Tengah Garden Walk
-    {1794, 2, 0, 0},  // #439 Loyang Avenue
-    {1796, 3, 0, 0},  // #440 Upper Serangoon Road
-    {1799, 3, 0, 0},  // #441 Upper Serangoon Road
-    {1802, 5, 0, 0},  // #442 Upper Bukit Timah Road
-    {1807, 3, 0, 0},  // #443 Upper Serangoon Road
-    {1810, 2, 0, 0},  // #444 Loyang Avenue
-    {1812, 7, 0, 0},  // #445 Ang Mo Kio Avenue 6
-    {1819, 7, 0, 0},  // #446 Upper Thomson Road
-    {1826, 6, 0, 0},  // #447 Hougang Avenue 2
-    {1832, 10, 0, 0},  // #448 Hougang Avenue 3
-    {1842, 4, 0, 0},  // #449 Upper Serangoon Road
-    {1846, 3, 0, 0},  // #450 Upper Bukit Timah Road
-    {1849, 6, 0, 0},  // #451 Ang Mo Kio Avenue 6
-    {1855, 5, 0, 0},  // #452 Ang Mo Kio Avenue 6
-    {1860, 5, 0, 0},  // #453 Hougang Avenue 2
-    {1865, 2, 0, 0},  // #454 Upper Thomson Road
-    {1867, 11, 0, 0},  // #455 Hougang Avenue 2
-    {1878, 4, 0, 0},  // #456 Ang Mo Kio Avenue 3
-    {1882, 5, 0, 0},  // #457 Ang Mo Kio Avenue 6
-    {1887, 4, 0, 0},  // #458 Upper Serangoon Road
-    {1891, 7, 0, 0},  // #459 Ang Mo Kio Avenue 3
-    {1898, 5, 0, 0},  // #460 Ang Mo Kio Avenue 3
-    {1903, 4, 0, 0},  // #461 Ang Mo Kio Avenue 3
-    {1907, 3, 0, 0},  // #462 Ang Mo Kio Avenue 3
-    {1910, 10, 0, 0},  // #463 Upper Bukit Timah Road
-    {1920, 3, 0, 0},  // #464 Pasir Ris Drive 1
-    {1923, 7, 0, 0},  // #465 Hougang Avenue 2
-    {1930, 5, 0, 0},  // #466 Ang Mo Kio Avenue 3
-    {1935, 3, 0, 0},  // #467 Ang Mo Kio Avenue 3
-    {1938, 7, 0, 0},  // #468 Upper Bukit Timah Road
-    {1945, 6, 0, 0},  // #469 Ang Mo Kio Avenue 6
-    {1951, 3, 0, 0},  // #470 Hougang Avenue 2
-    {1954, 2, 0, 0},  // #471 Ang Mo Kio Avenue 3
-    {1956, 8, 0, 0},  // #472 Ang Mo Kio Avenue 3
-    {1964, 4, 0, 0},  // #473 Ang Mo Kio Avenue 3
-    {1968, 4, 0, 0},  // #474 Ang Mo Kio Avenue 3
-    {1972, 15, 0, 0},  // #475 Ang Mo Kio Avenue 3
-    {1987, 3, 0, 0},  // #476 Ang Mo Kio Avenue 3
-    {1990, 12, 0, 0},  // #477 Ang Mo Kio Avenue 3
-    {2002, 4, 0, 0},  // #478 Ang Mo Kio Avenue 3
-    {2006, 4, 0, 0},  // #479 Ang Mo Kio Avenue 6
-    {2010, 6, 0, 0},  // #480 Upper Bukit Timah Road
-    {2016, 2, 0, 0},  // #481 Yio Chu Kang Road
-    {2018, 4, 0, 0},  // #482 Bukit Panjang Road
-    {2022, 3, 0, 0},  // #483 Bukit Panjang Road
-    {2025, 3, 0, 0},  // #484 Bukit Panjang Road
-    {2028, 10, 0, 0},  // #485 Ang Mo Kio Avenue 6
-    {2038, 2, 0, 0},  // #486 Yio Chu Kang Road
-    {2040, 3, 0, 0},  // #487 Bukit Panjang Road
-    {2043, 4, 0, 0},  // #488 Bukit Panjang Road
-    {2047, 5, 0, 0},  // #489 Ang Mo Kio Avenue 6
-    {2052, 2, 0, 0},  // #490 Choa Chu Kang Road
-    {2054, 2, 0, 0},  // #491 Choa Chu Kang Road
-    {2056, 2, 0, 0},  // #492 Pasir Ris Drive 1
-    {2058, 2, 2, 0},  // #493 Jelebu Road
-    {2060, 2, 0, 0},  // #494 Bukit Panjang Road
-    {2062, 8, 0, 0},  // #495 Bukit Panjang Road
-    {2070, 3, 0, 0},  // #496 Bukit Panjang Road
-    {2073, 5, 0, 0},  // #497 Ang Mo Kio Avenue 6
-    {2078, 2, 0, 0},  // #498 Bukit Panjang Road
-    {2080, 6, 0, 0},  // #499 Ang Mo Kio Avenue 6
-    {2086, 9, 0, 0},  // #500 Bukit Panjang Road
-    {2095, 2, 0, 0},  // #501 Choa Chu Kang Avenue 4
-    {2097, 14, 0, 0},  // #502 Lentor Avenue
-    {2111, 6, 0, 0},  // #503 Lentor Avenue
-    {2117, 4, 0, 0},  // #504 Lentor Avenue
-    {2121, 9, 0, 0},  // #505 Lentor Avenue
-    {2130, 13, 0, 0},  // #506 Lentor Avenue
-    {2143, 3, 0, 0},  // #507 Yishun Avenue 2
-    {2146, 2, 0, 0},  // #508 Sentul Walk
-    {2148, 2, 0, 0},  // #509 Yishun Avenue 2
-    {2150, 6, 0, 0},  // #510 Yishun Avenue 2
-    {2156, 5, 0, 0},  // #511 Yishun Avenue 2
-    {2161, 2, 0, 0},  // #512 Yishun Avenue 2
-    {2163, 2, 0, 0},  // #513 Yishun Avenue 2
-    {2165, 2, 0, 0},  // #514 Yishun Avenue 2
-    {2167, 4, 0, 0},  // #515 Yishun Avenue 2
-    {2171, 5, 0, 0},  // #516 Sembawang Road
-    {2176, 5, 0, 0},  // #517 Woodlands Avenue 3
-    {2181, 5, 0, 0},  // #518 Woodlands Avenue 3
-    {2186, 5, 0, 0},  // #519 Woodlands Avenue 3
-    {2191, 2, 0, 0},  // #520 Woodlands Road
-    {2193, 2, 0, 0},  // #521 Woodlands Avenue 5
-    {2195, 6, 0, 0},  // #522 Yishun Avenue 2
-    {2201, 7, 0, 0},  // #523 Woodlands Avenue 3
-    {2208, 4, 0, 0},  // #524 Sembawang Road
-    {2212, 2, 1, 0},  // #525 Woodlands Square
-    {2214, 3, 0, 0},  // #526 Woodlands Avenue 2
-    {2217, 2, 2, 0},  // #527 Woodlands Avenue 7
-    {2219, 6, 0, 0},  // #528 Yishun Avenue 2
-    {2225, 6, 0, 0},  // #529 Woodlands Avenue 7
-    {2231, 6, 0, 0},  // #530 Woodlands Avenue 7
-    {2237, 3, 0, 0},  // #531 Woodlands Avenue 7
-    {2240, 3, 0, 0},  // #532 Woodlands Avenue 7
-    {2243, 6, 0, 0},  // #533 Woodlands Avenue 7
-    {2249, 2, 0, 0},  // #534 Yishun Avenue 7
-    {2251, 2, 0, 0},  // #535 Yishun Avenue 7
-    {2253, 5, 0, 0},  // #536 Woodlands Avenue 7
-    {2258, 2, 0, 0},  // #537 Canberra Link
-    {2260, 2, 0, 0},  // #538 Canberra Link
+    {593, 5, 1, 0},  // #162 Kallang Road
+    {598, 3, 0, 0},  // #163 Commonwealth Avenue West
+    {601, 3, 0, 0},  // #164 Commonwealth Avenue West
+    {604, 3, 1, 0},  // #165 Crawford Street
+    {607, 2, 0, 0},  // #166 Holland Road
+    {609, 5, 0, 0},  // #167 Commonwealth Avenue West
+    {614, 10, 0, 0},  // #168 Commonwealth Avenue West
+    {624, 13, 0, 0},  // #169 Commonwealth Avenue West
+    {637, 7, 0, 0},  // #170 Marine Parade Road
+    {644, 3, 1, 0},  // #171 Kallang Road
+    {647, 6, 0, 0},  // #172 Bukit Timah Road
+    {653, 2, 0, 0},  // #173 Commonwealth Avenue West
+    {655, 2, 0, 0},  // #174 Jalan Besar
+    {657, 6, 1, 0},  // #175 Kallang Road
+    {663, 5, 0, 0},  // #176 Clementi Road
+    {668, 9, 0, 0},  // #177 Commonwealth Avenue West
+    {677, 2, 0, 0},  // #178 Bukit Timah Road
+    {679, 10, 1, 0},  // #179 Kallang Road
+    {689, 3, 0, 0},  // #180 Bukit Timah Road
+    {692, 2, 0, 0},  // #181 Jalan Besar
+    {694, 5, 1, 0},  // #182 Geylang Road
+    {699, 3, 0, 0},  // #183 Bukit Timah Road
+    {702, 3, 0, 0},  // #184 Jalan Besar
+    {705, 6, 1, 0},  // #185 Sims Avenue
+    {711, 3, 2, 0},  // #186 Serangoon Road
+    {714, 4, 0, 0},  // #187 Commonwealth Avenue West
+    {718, 13, 0, 0},  // #188 Commonwealth Avenue West
+    {731, 2, 0, 0},  // #189 Benoi Road
+    {733, 11, 0, 0},  // #190 Commonwealth Avenue West
+    {744, 5, 0, 0},  // #191 Commonwealth Avenue West
+    {749, 6, 1, 0},  // #192 Geylang Road
+    {755, 7, 1, 0},  // #193 Sims Avenue
+    {762, 3, 0, 0},  // #194 Clementi Road
+    {765, 2, 0, 0},  // #195 Holland Road
+    {767, 2, 0, 0},  // #196 Geylang Road
+    {769, 4, 0, 0},  // #197 Thomson Road
+    {773, 2, 0, 0},  // #198 Geylang Road
+    {775, 2, 0, 0},  // #199 Aljunied Road
+    {777, 4, 0, 0},  // #200 Paya Lebar Road
+    {781, 2, 0, 0},  // #201 West Coast Road
+    {783, 3, 0, 0},  // #202 Sims Avenue
+    {786, 4, 0, 0},  // #203 Aljunied Road
+    {790, 8, 0, 0},  // #204 Commonwealth Avenue West
+    {798, 2, 0, 0},  // #205 Sims Avenue
+    {800, 5, 0, 0},  // #206 Commonwealth Avenue West
+    {805, 2, 0, 0},  // #207 Serangoon Road
+    {807, 7, 0, 0},  // #208 Sims Avenue
+    {814, 2, 0, 0},  // #209 Bendemeer Road
+    {816, 4, 0, 0},  // #210 Clementi Road
+    {820, 4, 0, 0},  // #211 Paya Lebar Road
+    {824, 5, 0, 0},  // #212 Sims Avenue
+    {829, 2, 0, 0},  // #213 Thomson Road
+    {831, 4, 0, 0},  // #214 Clementi Road
+    {835, 4, 0, 0},  // #215 Changi Road
+    {839, 2, 0, 0},  // #216 Ayer Rajah Expressway (AYE)
+    {841, 2, 0, 0},  // #217 Thomson Road
+    {843, 2, 0, 0},  // #218 Changi Road
+    {845, 4, 0, 0},  // #219 Aljunied Road
+    {849, 2, 0, 0},  // #220 Changi Road
+    {851, 2, 0, 0},  // #221 Holland Road
+    {853, 2, 0, 0},  // #222 Dunearn Road
+    {855, 4, 0, 0},  // #223 Serangoon Road
+    {859, 3, 0, 0},  // #224 Thomson Road
+    {862, 6, 0, 0},  // #225 Commonwealth Avenue West
+    {868, 3, 0, 0},  // #226 Clementi Road
+    {871, 6, 0, 0},  // #227 Aljunied Road
+    {877, 8, 0, 0},  // #228 Thomson Road
+    {885, 2, 0, 0},  // #229 Changi Road
+    {887, 4, 0, 0},  // #230 Clementi Road
+    {891, 3, 0, 0},  // #231 Commonwealth Avenue West
+    {894, 3, 0, 0},  // #232 Jalan Eunos
+    {897, 3, 0, 0},  // #233 Changi Road
+    {900, 2, 0, 0},  // #234 Dunearn Road
+    {902, 3, 0, 0},  // #235 Paya Lebar Road
+    {905, 3, 0, 0},  // #236 Paya Lebar Road
+    {908, 3, 0, 0},  // #237 Bendemeer Road
+    {911, 3, 0, 0},  // #238 Ulu Pandan Road
+    {914, 9, 0, 0},  // #239 Sims Avenue East
+    {923, 2, 0, 0},  // #240 Ulu Pandan Road
+    {925, 4, 0, 0},  // #241 Changi Road
+    {929, 3, 0, 0},  // #242 Clementi Road
+    {932, 7, 0, 0},  // #243 Sims Avenue East
+    {939, 3, 0, 0},  // #244 New Upper Changi Road
+    {942, 2, 0, 0},  // #245 Jalan Eunos
+    {944, 9, 0, 0},  // #246 Clementi Road
+    {953, 11, 0, 0},  // #247 Clementi Road
+    {964, 7, 0, 0},  // #248 Thomson Road
+    {971, 4, 0, 0},  // #249 Serangoon Road
+    {975, 2, 0, 0},  // #250 New Upper Changi Road
+    {977, 3, 0, 0},  // #251 Paya Lebar Road
+    {980, 4, 0, 0},  // #252 New Upper Changi Road
+    {984, 2, 0, 0},  // #253 Ayer Rajah Expressway
+    {986, 4, 0, 0},  // #254 New Upper Changi Road
+    {990, 4, 0, 0},  // #255 Aljunied Road
+    {994, 5, 0, 0},  // #256 Paya Lebar Road
+    {999, 5, 0, 0},  // #257 New Upper Changi Road
+    {1004, 5, 0, 0},  // #258 New Upper Changi Road
+    {1009, 3, 0, 0},  // #259 Bendemeer Road
+    {1012, 2, 0, 0},  // #260 Paya Lebar Road
+    {1014, 2, 0, 0},  // #261 Aljunied Road
+    {1016, 2, 0, 0},  // #262 New Upper Changi Road
+    {1018, 4, 0, 0},  // #263 New Upper Changi Road
+    {1022, 2, 0, 0},  // #264 New Upper Changi Road
+    {1024, 3, 0, 0},  // #265 New Upper Changi Road
+    {1027, 2, 0, 0},  // #266 New Upper Changi Road
+    {1029, 3, 0, 0},  // #267 Thomson Road
+    {1032, 2, 0, 0},  // #268 Benoi Road
+    {1034, 2, 0, 0},  // #269 Aljunied Road
+    {1036, 4, 0, 0},  // #270 New Upper Changi Road
+    {1040, 4, 0, 0},  // #271 Aljunied Road
+    {1044, 2, 0, 0},  // #272 Jalan Eunos
+    {1046, 3, 0, 0},  // #273 New Upper Changi Road
+    {1049, 4, 0, 0},  // #274 Paya Lebar Road
+    {1053, 13, 0, 0},  // #275 Clementi Road
+    {1066, 5, 0, 0},  // #276 New Upper Changi Road
+    {1071, 4, 0, 0},  // #277 Paya Lebar Road
+    {1075, 2, 0, 0},  // #278 Dunearn Road
+    {1077, 2, 0, 0},  // #279 Bukit Timah Road
+    {1079, 9, 0, 0},  // #280 Clementi Road
+    {1088, 3, 0, 0},  // #281 New Upper Changi Road
+    {1091, 5, 0, 0},  // #282 Jalan Eunos
+    {1096, 2, 0, 0},  // #283 Jalan Eunos
+    {1098, 12, 0, 0},  // #284 Circuit Road
+    {1110, 3, 0, 0},  // #285 Aljunied Road
+    {1113, 3, 0, 0},  // #286 Bendemeer Road
+    {1116, 6, 0, 0},  // #287 MacPherson Road
+    {1122, 2, 0, 0},  // #288 New Upper Changi Road
+    {1124, 2, 0, 0},  // #289 New Upper Changi Road
+    {1126, 4, 0, 0},  // #290 Jurong Town Hall Road
+    {1130, 6, 0, 0},  // #291 Thomson Road
+    {1136, 10, 0, 0},  // #292 Upper Changi Road East
+    {1146, 7, 0, 0},  // #293 Jalan Eunos
+    {1153, 3, 0, 0},  // #294 Eunos Link
+    {1156, 2, 0, 0},  // #295 Dunearn Road
+    {1158, 2, 0, 0},  // #296 Toh Tuck Avenue
+    {1160, 2, 0, 0},  // #297 Thomson Road
+    {1162, 2, 0, 0},  // #298 Toh Tuck Avenue
+    {1164, 4, 0, 0},  // #299 Aljunied Road
+    {1168, 5, 0, 0},  // #300 Jurong Town Hall Road
+    {1173, 3, 0, 0},  // #301 Lorong 6 Toa Payoh
+    {1176, 3, 0, 0},  // #302 MacPherson Road
+    {1179, 5, 0, 0},  // #303 Lorong 6 Toa Payoh
+    {1184, 4, 0, 0},  // #304 MacPherson Road
+    {1188, 2, 0, 0},  // #305 Jurong Town Hall Road
+    {1190, 2, 0, 0},  // #306 Bukit Timah Road
+    {1192, 3, 0, 0},  // #307 Upper Serangoon Road
+    {1195, 3, 0, 0},  // #308 Lorong 6 Toa Payoh
+    {1198, 3, 0, 0},  // #309 Bedok North Avenue 3
+    {1201, 3, 0, 0},  // #310 Jurong Town Hall Road
+    {1204, 3, 0, 0},  // #311 Paya Lebar Road
+    {1207, 5, 0, 0},  // #312 Eunos Link
+    {1212, 4, 0, 0},  // #313 Toh Tuck Avenue
+    {1216, 11, 0, 0},  // #314 Thomson Road
+    {1227, 4, 0, 0},  // #315 Eunos Link
+    {1231, 6, 0, 0},  // #316 Upper Changi Road East
+    {1237, 4, 0, 0},  // #317 Upper Serangoon Road
+    {1241, 2, 0, 0},  // #318 Toh Tuck Avenue
+    {1243, 3, 0, 0},  // #319 Jurong Town Hall Road
+    {1246, 10, 0, 0},  // #320 Jurong Town Hall Road
+    {1256, 2, 0, 0},  // #321 Toh Tuck Avenue
+    {1258, 3, 0, 0},  // #322 Upper Paya Lebar Road
+    {1261, 4, 0, 0},  // #323 Upper Serangoon Road
+    {1265, 5, 0, 0},  // #324 Eunos Link
+    {1270, 7, 0, 0},  // #325 Clementi Road
+    {1277, 4, 0, 0},  // #326 Eunos Link
+    {1281, 4, 0, 0},  // #327 Upper Serangoon Road
+    {1285, 2, 0, 0},  // #328 Bedok North Avenue 3
+    {1287, 2, 0, 0},  // #329 Simei Avenue
+    {1289, 3, 0, 0},  // #330 Simei Avenue
+    {1292, 4, 0, 0},  // #331 Bedok North Avenue 3
+    {1296, 2, 0, 0},  // #332 Thomson Road
+    {1298, 8, 0, 0},  // #333 Thomson Road
+    {1306, 3, 0, 0},  // #334 Jurong West Street 64
+    {1309, 3, 0, 0},  // #335 Upper Serangoon Road
+    {1312, 4, 0, 0},  // #336 Eunos Link
+    {1316, 3, 0, 0},  // #337 Bedok North Avenue 3
+    {1319, 2, 0, 0},  // #338 Eunos Link
+    {1321, 2, 0, 0},  // #339 Boon Lay Way
+    {1323, 2, 0, 0},  // #340 Upper Serangoon Road
+    {1325, 6, 0, 0},  // #341 Upper Paya Lebar Road
+    {1331, 11, 0, 0},  // #342 Hougang Avenue 3
+    {1342, 2, 0, 0},  // #343 Jurong West Street 64
+    {1344, 2, 0, 0},  // #344 Boon Lay Way
+    {1346, 3, 0, 0},  // #345 Simei Avenue
+    {1349, 2, 0, 0},  // #346 Simei Avenue
+    {1351, 2, 0, 0},  // #347 Jurong East Central
+    {1353, 2, 0, 0},  // #348 Upper Paya Lebar Road
+    {1355, 2, 0, 0},  // #349 Jurong West Central 2
+    {1357, 3, 0, 0},  // #350 Upper Paya Lebar Road
+    {1360, 6, 0, 0},  // #351 Jalan Jurong Kechil
+    {1366, 15, 0, 0},  // #352 Jurong Town Hall Road
+    {1381, 2, 0, 0},  // #353 Upper Serangoon Road
+    {1383, 2, 0, 0},  // #354 Upper Serangoon Road
+    {1385, 4, 0, 0},  // #355 Simei Avenue
+    {1389, 2, 0, 0},  // #356 Jalan Boon Lay
+    {1391, 14, 0, 0},  // #357 Hougang Avenue 3
+    {1405, 2, 0, 0},  // #358 Jalan Boon Lay
+    {1407, 4, 0, 0},  // #359 Hougang Avenue 3
+    {1411, 2, 0, 0},  // #360 Jalan Anak Bukit
+    {1413, 5, 1, 0},  // #361 Braddell Road
+    {1418, 4, 0, 0},  // #362 Upper Serangoon Road
+    {1422, 9, 0, 0},  // #363 Braddell Road
+    {1431, 6, 0, 0},  // #364 Upper Paya Lebar Road
+    {1437, 2, 0, 0},  // #365 Braddell Road
+    {1439, 6, 0, 0},  // #366 Upper Thomson Road
+    {1445, 6, 0, 0},  // #367 Braddell Road
+    {1451, 8, 0, 0},  // #368 Upper Bukit Timah Road
+    {1459, 2, 0, 0},  // #369 Simei Avenue
+    {1461, 5, 0, 0},  // #370 Tampines Avenue 1
+    {1466, 9, 0, 0},  // #371 Tampines Avenue 1
+    {1475, 4, 0, 0},  // #372 Tampines Avenue 1
+    {1479, 3, 0, 0},  // #373 Hougang Avenue 3
+    {1482, 8, 0, 0},  // #374 Tampines Avenue 1
+    {1490, 9, 0, 0},  // #375 Hougang Avenue 3
+    {1499, 3, 0, 0},  // #376 Upper Serangoon Road
+    {1502, 3, 0, 0},  // #377 Upper Paya Lebar Road
+    {1505, 5, 0, 0},  // #378 Tampines Avenue 5
+    {1510, 3, 0, 0},  // #379 Tampines Avenue 2
+    {1513, 4, 0, 0},  // #380 Upper Paya Lebar Road
+    {1517, 4, 0, 0},  // #381 Tampines Avenue 2
+    {1521, 5, 0, 0},  // #382 Upper Paya Lebar Road
+    {1526, 4, 0, 0},  // #383 Tampines Avenue 2
+    {1530, 6, 0, 0},  // #384 Upper Bukit Timah Road
+    {1536, 3, 0, 0},  // #385 Upper Serangoon Road
+    {1539, 4, 0, 0},  // #386 Upper Serangoon Road
+    {1543, 4, 0, 0},  // #387 Upper Thomson Road
+    {1547, 2, 0, 0},  // #388 T2 Departure Drive
+    {1549, 6, 0, 0},  // #389 Tampines Avenue 1
+    {1555, 3, 0, 0},  // #390 Tampines Avenue 2
+    {1558, 7, 0, 0},  // #391 Upper Bukit Timah Road
+    {1565, 2, 0, 0},  // #392 Jurong West Avenue 2
+    {1567, 3, 0, 0},  // #393 Upper Serangoon Road
+    {1570, 2, 0, 0},  // #394 Tampines Avenue 2
+    {1572, 7, 0, 0},  // #395 Tampines Avenue 2
+    {1579, 2, 0, 0},  // #396 Upper Serangoon Road
+    {1581, 3, 0, 0},  // #397 Upper Thomson Road
+    {1584, 8, 0, 0},  // #398 Upper Paya Lebar Road
+    {1592, 2, 0, 0},  // #399 Upper Serangoon Road
+    {1594, 5, 0, 0},  // #400 Upper Paya Lebar Road
+    {1599, 9, 0, 0},  // #401 Tampines Avenue 5
+    {1608, 11, 0, 0},  // #402 Upper Thomson Road
+    {1619, 10, 0, 0},  // #403 Hougang Avenue 3
+    {1629, 6, 0, 0},  // #404 Tampines Avenue 2
+    {1635, 4, 0, 0},  // #405 Upper Serangoon Road
+    {1639, 5, 0, 0},  // #406 Upper Thomson Road
+    {1644, 5, 0, 0},  // #407 Upper Paya Lebar Road
+    {1649, 6, 0, 0},  // #408 Hougang Avenue 3
+    {1655, 2, 0, 0},  // #409 Marymount Road
+    {1657, 2, 0, 0},  // #410 Boundary Road
+    {1659, 2, 0, 0},  // #411 Upper Thomson Road
+    {1661, 2, 0, 0},  // #412 Upper Bukit Timah Road
+    {1663, 6, 0, 0},  // #413 Upper Serangoon Road
+    {1669, 7, 0, 0},  // #414 Upper Bukit Timah Road
+    {1676, 2, 0, 0},  // #415 Boundary Road
+    {1678, 3, 0, 0},  // #416 Boundary Road
+    {1681, 4, 0, 0},  // #417 Boundary Road
+    {1685, 3, 0, 0},  // #418 Boundary Road
+    {1688, 2, 0, 0},  // #419 Boundary Road
+    {1690, 4, 0, 0},  // #420 Boundary Road
+    {1694, 7, 0, 0},  // #421 Upper Thomson Road
+    {1701, 2, 0, 0},  // #422 Boundary Road
+    {1703, 2, 0, 0},  // #423 Tampines Avenue 7
+    {1705, 4, 0, 0},  // #424 Upper Serangoon Road
+    {1709, 11, 0, 0},  // #425 Upper Bukit Timah Road
+    {1720, 2, 0, 0},  // #426 Tampines Avenue 7
+    {1722, 4, 0, 0},  // #427 Hougang Avenue 3
+    {1726, 2, 0, 0},  // #428 Tampines Avenue 7
+    {1728, 12, 0, 0},  // #429 Upper Thomson Road
+    {1740, 9, 0, 0},  // #430 Upper Thomson Road
+    {1749, 11, 0, 0},  // #431 Upper Bukit Timah Road
+    {1760, 4, 0, 0},  // #432 Tampines Avenue 10
+    {1764, 2, 0, 0},  // #433 Upper Serangoon Road
+    {1766, 7, 0, 0},  // #434 Upper Serangoon Road
+    {1773, 7, 0, 0},  // #435 Hougang Avenue 3
+    {1780, 2, 0, 0},  // #436 Upper Serangoon Road
+    {1782, 10, 0, 0},  // #437 Upper Serangoon Road
+    {1792, 3, 0, 0},  // #438 Tengah Garden Walk
+    {1795, 2, 0, 0},  // #439 Loyang Avenue
+    {1797, 3, 0, 0},  // #440 Upper Serangoon Road
+    {1800, 3, 0, 0},  // #441 Upper Serangoon Road
+    {1803, 5, 0, 0},  // #442 Upper Bukit Timah Road
+    {1808, 3, 0, 0},  // #443 Upper Serangoon Road
+    {1811, 2, 0, 0},  // #444 Loyang Avenue
+    {1813, 7, 0, 0},  // #445 Ang Mo Kio Avenue 6
+    {1820, 7, 0, 0},  // #446 Upper Thomson Road
+    {1827, 6, 0, 0},  // #447 Hougang Avenue 2
+    {1833, 10, 0, 0},  // #448 Hougang Avenue 3
+    {1843, 4, 0, 0},  // #449 Upper Serangoon Road
+    {1847, 3, 0, 0},  // #450 Upper Bukit Timah Road
+    {1850, 6, 0, 0},  // #451 Ang Mo Kio Avenue 6
+    {1856, 5, 0, 0},  // #452 Ang Mo Kio Avenue 6
+    {1861, 5, 0, 0},  // #453 Hougang Avenue 2
+    {1866, 2, 0, 0},  // #454 Upper Thomson Road
+    {1868, 11, 0, 0},  // #455 Hougang Avenue 2
+    {1879, 4, 0, 0},  // #456 Ang Mo Kio Avenue 3
+    {1883, 5, 0, 0},  // #457 Ang Mo Kio Avenue 6
+    {1888, 4, 0, 0},  // #458 Upper Serangoon Road
+    {1892, 7, 0, 0},  // #459 Ang Mo Kio Avenue 3
+    {1899, 5, 0, 0},  // #460 Ang Mo Kio Avenue 3
+    {1904, 4, 0, 0},  // #461 Ang Mo Kio Avenue 3
+    {1908, 3, 0, 0},  // #462 Ang Mo Kio Avenue 3
+    {1911, 10, 0, 0},  // #463 Upper Bukit Timah Road
+    {1921, 3, 0, 0},  // #464 Pasir Ris Drive 1
+    {1924, 7, 0, 0},  // #465 Hougang Avenue 2
+    {1931, 5, 0, 0},  // #466 Ang Mo Kio Avenue 3
+    {1936, 3, 0, 0},  // #467 Ang Mo Kio Avenue 3
+    {1939, 7, 0, 0},  // #468 Upper Bukit Timah Road
+    {1946, 6, 0, 0},  // #469 Ang Mo Kio Avenue 6
+    {1952, 3, 0, 0},  // #470 Hougang Avenue 2
+    {1955, 2, 0, 0},  // #471 Ang Mo Kio Avenue 3
+    {1957, 8, 0, 0},  // #472 Ang Mo Kio Avenue 3
+    {1965, 4, 0, 0},  // #473 Ang Mo Kio Avenue 3
+    {1969, 4, 0, 0},  // #474 Ang Mo Kio Avenue 3
+    {1973, 15, 0, 0},  // #475 Ang Mo Kio Avenue 3
+    {1988, 3, 0, 0},  // #476 Ang Mo Kio Avenue 3
+    {1991, 12, 0, 0},  // #477 Ang Mo Kio Avenue 3
+    {2003, 4, 0, 0},  // #478 Ang Mo Kio Avenue 3
+    {2007, 4, 0, 0},  // #479 Ang Mo Kio Avenue 6
+    {2011, 6, 0, 0},  // #480 Upper Bukit Timah Road
+    {2017, 2, 0, 0},  // #481 Yio Chu Kang Road
+    {2019, 4, 0, 0},  // #482 Bukit Panjang Road
+    {2023, 3, 0, 0},  // #483 Bukit Panjang Road
+    {2026, 3, 0, 0},  // #484 Bukit Panjang Road
+    {2029, 10, 0, 0},  // #485 Ang Mo Kio Avenue 6
+    {2039, 2, 0, 0},  // #486 Yio Chu Kang Road
+    {2041, 3, 0, 0},  // #487 Bukit Panjang Road
+    {2044, 4, 0, 0},  // #488 Bukit Panjang Road
+    {2048, 5, 0, 0},  // #489 Ang Mo Kio Avenue 6
+    {2053, 2, 0, 0},  // #490 Choa Chu Kang Road
+    {2055, 2, 0, 0},  // #491 Choa Chu Kang Road
+    {2057, 2, 0, 0},  // #492 Pasir Ris Drive 1
+    {2059, 2, 2, 0},  // #493 Jelebu Road
+    {2061, 2, 0, 0},  // #494 Bukit Panjang Road
+    {2063, 8, 0, 0},  // #495 Bukit Panjang Road
+    {2071, 3, 0, 0},  // #496 Bukit Panjang Road
+    {2074, 5, 0, 0},  // #497 Ang Mo Kio Avenue 6
+    {2079, 2, 0, 0},  // #498 Bukit Panjang Road
+    {2081, 6, 0, 0},  // #499 Ang Mo Kio Avenue 6
+    {2087, 9, 0, 0},  // #500 Bukit Panjang Road
+    {2096, 2, 0, 0},  // #501 Choa Chu Kang Avenue 4
+    {2098, 14, 0, 0},  // #502 Lentor Avenue
+    {2112, 6, 0, 0},  // #503 Lentor Avenue
+    {2118, 4, 0, 0},  // #504 Lentor Avenue
+    {2122, 9, 0, 0},  // #505 Lentor Avenue
+    {2131, 13, 0, 0},  // #506 Lentor Avenue
+    {2144, 3, 0, 0},  // #507 Yishun Avenue 2
+    {2147, 2, 0, 0},  // #508 Sentul Walk
+    {2149, 2, 0, 0},  // #509 Yishun Avenue 2
+    {2151, 6, 0, 0},  // #510 Yishun Avenue 2
+    {2157, 5, 0, 0},  // #511 Yishun Avenue 2
+    {2162, 2, 0, 0},  // #512 Yishun Avenue 2
+    {2164, 2, 0, 0},  // #513 Yishun Avenue 2
+    {2166, 2, 0, 0},  // #514 Yishun Avenue 2
+    {2168, 4, 0, 0},  // #515 Yishun Avenue 2
+    {2172, 5, 0, 0},  // #516 Sembawang Road
+    {2177, 5, 0, 0},  // #517 Woodlands Avenue 3
+    {2182, 5, 0, 0},  // #518 Woodlands Avenue 3
+    {2187, 5, 0, 0},  // #519 Woodlands Avenue 3
+    {2192, 2, 0, 0},  // #520 Woodlands Road
+    {2194, 2, 0, 0},  // #521 Woodlands Avenue 5
+    {2196, 6, 0, 0},  // #522 Yishun Avenue 2
+    {2202, 7, 0, 0},  // #523 Woodlands Avenue 3
+    {2209, 4, 0, 0},  // #524 Sembawang Road
+    {2213, 2, 1, 0},  // #525 Woodlands Square
+    {2215, 3, 0, 0},  // #526 Woodlands Avenue 2
+    {2218, 2, 2, 0},  // #527 Woodlands Avenue 7
+    {2220, 6, 0, 0},  // #528 Yishun Avenue 2
+    {2226, 6, 0, 0},  // #529 Woodlands Avenue 7
+    {2232, 6, 0, 0},  // #530 Woodlands Avenue 7
+    {2238, 3, 0, 0},  // #531 Woodlands Avenue 7
+    {2241, 3, 0, 0},  // #532 Woodlands Avenue 7
+    {2244, 6, 0, 0},  // #533 Woodlands Avenue 7
+    {2250, 2, 0, 0},  // #534 Yishun Avenue 7
+    {2252, 2, 0, 0},  // #535 Yishun Avenue 7
+    {2254, 5, 0, 0},  // #536 Woodlands Avenue 7
+    {2259, 2, 0, 0},  // #537 Canberra Link
+    {2261, 2, 0, 0},  // #538 Canberra Link
 };

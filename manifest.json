@@ -6,16 +6,16 @@
   "path_points": 1380,
   "files": {
     "data/buslanes.json": {
-      "bytes": 91592,
-      "sha256": "2e5ac4e7b00469c62f45c32b190dd161457920bd2b6dd492b44148884e78b180"
+      "bytes": 91458,
+      "sha256": "14eef462094f16088276bc3ab04ec7e08f4c0f1637ca3b018ce1fc779b21e505"
     },
     "data/buslanes.bin": {
-      "bytes": 22604,
-      "sha256": "c2e0f8cf02ee5768ff8aabb495653d62c01eb4f324d9674084cca026ef27a3ed"
+      "bytes": 22564,
+      "sha256": "6aa2b76e2b3beeb3900997c71e1afb7bb9a5d6d364a9fe0593d5cb16809c70e4"
     },
     "data/bus_lane_data.h": {
-      "bytes": 83772,
-      "sha256": "41d738f77adafd82be303b5c046b88e7e2ea6a56d316f8df05b67ad46e1c83db"
+      "bytes": 83670,
+      "sha256": "f9a93821145e696aa17b8461185035774bb059eb5682c1292401e683a83123e1"
     },
     "data/cameras.csv": {
       "bytes": 67188,
@@ -40,14 +40,14 @@
   },
   "max_id": 350,
   "buslanes": {
-    "version": 20261202,
-    "updated": "2026-12-02",
+    "version": 20270101,
+    "updated": "2027-01-01",
     "stretches": 538,
-    "points": 2262,
-    "length_km": 180.8,
+    "points": 2263,
+    "length_km": 180.9,
     "sources": {
-      "lane_marking": "2026-10-06T10:08:54+08:00",
-      "traffic_sign": "2026-12-01T10:07:01+08:00",
+      "lane_marking": "2026-10-04T22:13:47+08:00",
+      "traffic_sign": "2026-12-13T17:33:21+08:00",
       "holidays": "2026-07-03T16:04:00+08:00"
     }
   },
